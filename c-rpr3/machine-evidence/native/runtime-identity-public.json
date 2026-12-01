@@ -1,0 +1,227 @@
+{
+  "available_ram_before_bytes": 133553750016,
+  "binary_sha256": "bb08f67bf4edb32671c689b60f5162039ae87c7e10031f2571db2044c959fecd",
+  "candidate_counts_measured": {
+    "1": 150,
+    "2": 290,
+    "6": 60
+  },
+  "candidate_visits_measured": 1090,
+  "configuration": "native",
+  "cpu_selected": 2,
+  "elf_machine": 62,
+  "exact_original_stream_mismatches": 0,
+  "executed_queries": 100,
+  "failed_attempts": 0,
+  "free_disk_before_bytes": 5282553856,
+  "full_finish_event": {
+    "candidates": 2,
+    "edge": 3825,
+    "pending": 0,
+    "provisional_after_returns": 2,
+    "returns_handled": 2,
+    "scouted_points": 22945,
+    "status": "supported",
+    "withdrawn_after_returns": 0
+  },
+  "latency": {
+    "admission_ns": {
+      "maximum_ns": 17149,
+      "median_ns": 1300.0,
+      "minimum_ns": 650,
+      "n": 500,
+      "p95_ns": 3640
+    },
+    "fetch_ns": {
+      "maximum_ns": 230,
+      "median_ns": 60.0,
+      "minimum_ns": 30,
+      "n": 500,
+      "p95_ns": 169
+    },
+    "rpr_completion_ns": {
+      "maximum_ns": 18320,
+      "median_ns": 1895.0,
+      "minimum_ns": 1010,
+      "n": 500,
+      "p95_ns": 4859
+    },
+    "search_ns": {
+      "maximum_ns": 2290,
+      "median_ns": 610.0,
+      "minimum_ns": 300,
+      "n": 500,
+      "p95_ns": 1219
+    }
+  },
+  "measured_attempts": 500,
+  "original_event_types": [
+    "ADMITTED",
+    "ADMITTED",
+    "PROVISIONAL",
+    "PACKET",
+    "COMPLETE"
+  ],
+  "page_summary": {
+    "complete_allocator_inventory": false,
+    "covering_mapping_count": 5,
+    "covering_mapping_kinds": {
+      "anonymous": 4,
+      "heap": 1
+    },
+    "cross_host_page_equality_established": false,
+    "fully_covered_range_count": 17169,
+    "huge_page_fields": {
+      "AnonHugePages": {
+        "invalid_value_count": 0,
+        "maximum_mapping_kb": 0,
+        "missing_mapping_count": 0,
+        "reported_mapping_count": 5,
+        "total_kb_across_covering_mappings": 0
+      },
+      "FilePmdMapped": {
+        "invalid_value_count": 0,
+        "maximum_mapping_kb": 0,
+        "missing_mapping_count": 0,
+        "reported_mapping_count": 5,
+        "total_kb_across_covering_mappings": 0
+      },
+      "Private_Hugetlb": {
+        "invalid_value_count": 0,
+        "maximum_mapping_kb": 0,
+        "missing_mapping_count": 0,
+        "reported_mapping_count": 5,
+        "total_kb_across_covering_mappings": 0
+      },
+      "Shared_Hugetlb": {
+        "invalid_value_count": 0,
+        "maximum_mapping_kb": 0,
+        "missing_mapping_count": 0,
+        "reported_mapping_count": 5,
+        "total_kb_across_covering_mappings": 0
+      },
+      "ShmemPmdMapped": {
+        "invalid_value_count": 0,
+        "maximum_mapping_kb": 0,
+        "missing_mapping_count": 0,
+        "reported_mapping_count": 5,
+        "total_kb_across_covering_mappings": 0
+      }
+    },
+    "input_hashes": {
+      "index_ranges_sha256": "b16dcb19dc993eb592c40853752053fa35f339fc2a321761fa1e899b483b303a",
+      "smaps_sha256": "1e6bc72f3e3819822dc658b79a81d39c9136fd5d0bdb1a8ce5532f57aa4ffe36"
+    },
+    "invalid_range_count": 0,
+    "limitations": [
+      "Page claims apply only to actual mappings overlapping recorded live index allocations.",
+      "Recorded spans omit allocator metadata, libc-owned storage and query scratch; they are not a complete process allocation inventory.",
+      "Registry spans cover active records and recorded lookup arrays; unused registry allocation capacity may be outside the recorded spans.",
+      "Mapping-level huge-page counters describe the whole covering mapping, which can also contain unrelated allocations.",
+      "This is one saved post-warm-up observation; it does not establish page sizes for another host or every later allocation."
+    ],
+    "page_size_fields": {
+      "KernelPageSize": {
+        "invalid_mapping_count": 0,
+        "mapping_counts_by_value": {
+          "4 kB": 5
+        },
+        "missing_mapping_count": 0
+      },
+      "MMUPageSize": {
+        "invalid_mapping_count": 0,
+        "mapping_counts_by_value": {
+          "4 kB": 5
+        },
+        "missing_mapping_count": 0
+      }
+    },
+    "process_identity_check": "consistent",
+    "range_size_sum_bytes": 19410826,
+    "ranges_overlapping_multiple_mappings": 0,
+    "recorded_range_count": 17169,
+    "saved_mapping_count": 14,
+    "schema": "rpr3-c-saved-index-pages-public-v1",
+    "status": "MAPPED",
+    "uncovered_range_count": 0,
+    "unique_recorded_bytes": 19410826,
+    "unique_uncovered_bytes": 0,
+    "valid_range_count": 17169
+  },
+  "passes": 5,
+  "protected_jobs_detected_after": 0,
+  "protected_jobs_detected_before": 0,
+  "quality_wrong_case_ids": [
+    "h051-two-edition-unchanged"
+  ],
+  "raw_return_counts_measured": {
+    "1": 200,
+    "2": 240,
+    "6": 60
+  },
+  "raw_returns_measured": 1040,
+  "resident_fetch_byte_summary": {
+    "maximum": 2934,
+    "median": 898.5,
+    "minimum": 418,
+    "total": 487075
+  },
+  "runtime": {
+    "affinity": [
+      2
+    ],
+    "architecture": "x86_64",
+    "canonical_geometry_sha256": "c1d38a37ac5c9bbe02ce2477b7759b5ead96362234214ba98f5eff21a85ed5d1",
+    "canonical_records_sha256": "3f796bed71c470ad3a6b4e24c2e3ebee56a63b24626c6a227733e7bd3ec9e4ac",
+    "clock": "CLOCK_MONOTONIC_RAW",
+    "compiled_answer_cache_enabled": false,
+    "compiled_cache_hits": 0,
+    "compiler": "14.2.0",
+    "compressed_decoder": false,
+    "compression": "none; authenticated text snapshot and integer slot lists",
+    "crypto_fast_selftest": 1,
+    "crypto_sha_extensions": 1,
+    "engine": "recovered RPR3 C",
+    "geometry_points": 22945,
+    "groups": 14073,
+    "hash_cache": 0,
+    "index_mode": 1,
+    "kernel": "6.8.0-71-generic",
+    "native_timing_enabled": true,
+    "original_source_sha256": "c27151137d74b763869a6c867b6478814facc199f52d6486d3a1dd371610e5cf",
+    "packed_records": 1,
+    "records": 8645
+  },
+  "search_p95_spread_percent": 18.78736122971818,
+  "search_pass_medians_ns": [
+    659.0,
+    610.0,
+    595.5,
+    590.0,
+    590.0
+  ],
+  "search_pass_p95_ns": [
+    1391,
+    1250,
+    1200,
+    1210,
+    1171
+  ],
+  "selected_cpu_tick_delta": {
+    "guest": 0,
+    "guest_nice": 0,
+    "idle": 23,
+    "iowait": 0,
+    "irq": 0,
+    "nice": 10,
+    "softirq": 0,
+    "steal": 0,
+    "system": 4,
+    "user": 0
+  },
+  "speed_qualification": "Exploratory KVM guest. Physical exclusivity and CPU governor/frequency are not established; p95 search is unstable by the declared10% rule.",
+  "static_linked": true,
+  "thread_count_after_warmup": 1,
+  "timer_overhead_calibration": "Not performed. Raw intervals include surrounding clock/function dispatch overhead; no overhead subtraction or timer precision claim.",
+  "warmup_attempts": 100
+}

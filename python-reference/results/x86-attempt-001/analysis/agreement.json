@@ -1,0 +1,103 @@
+{
+  "cross_host": {
+    "reason": "No second native host result set supplied",
+    "status": "NOT_RUN"
+  },
+  "difference_records": 0,
+  "protocol": "andrew-radial-rpr-fiqa-validation-512x24-v1",
+  "score_rule": "Exact ranked IDs, version, source references and content hashes; normalized scores compared at four decimals; exact float.hex drift counted separately",
+  "tie_rule": "Original exact numeric score descending, source ID ascending; never resort rounded-score ties",
+  "within_host": [
+    {
+      "expected_queries": 24,
+      "failed_or_invalid_pairs": 0,
+      "four_decimal_score_matches": 24,
+      "full_score_hex_drift_queries": 0,
+      "label": "original_normal_api_vs_warmup",
+      "mismatches": 0,
+      "missing_queries": 0,
+      "ranked_id_source_matches": 24,
+      "semantic_matches": 24,
+      "status": "PASS",
+      "successful_pairs": 24,
+      "unexpected_left": [],
+      "unexpected_right": []
+    },
+    {
+      "expected_queries": 24,
+      "failed_or_invalid_pairs": 0,
+      "four_decimal_score_matches": 24,
+      "full_score_hex_drift_queries": 0,
+      "label": "original_normal_api_vs_measured_pass_1",
+      "mismatches": 0,
+      "missing_queries": 0,
+      "ranked_id_source_matches": 24,
+      "semantic_matches": 24,
+      "status": "PASS",
+      "successful_pairs": 24,
+      "unexpected_left": [],
+      "unexpected_right": []
+    },
+    {
+      "expected_queries": 24,
+      "failed_or_invalid_pairs": 0,
+      "four_decimal_score_matches": 24,
+      "full_score_hex_drift_queries": 0,
+      "label": "original_normal_api_vs_measured_pass_2",
+      "mismatches": 0,
+      "missing_queries": 0,
+      "ranked_id_source_matches": 24,
+      "semantic_matches": 24,
+      "status": "PASS",
+      "successful_pairs": 24,
+      "unexpected_left": [],
+      "unexpected_right": []
+    },
+    {
+      "expected_queries": 24,
+      "failed_or_invalid_pairs": 0,
+      "four_decimal_score_matches": 24,
+      "full_score_hex_drift_queries": 0,
+      "label": "original_normal_api_vs_measured_pass_3",
+      "mismatches": 0,
+      "missing_queries": 0,
+      "ranked_id_source_matches": 24,
+      "semantic_matches": 24,
+      "status": "PASS",
+      "successful_pairs": 24,
+      "unexpected_left": [],
+      "unexpected_right": []
+    },
+    {
+      "expected_queries": 24,
+      "failed_or_invalid_pairs": 0,
+      "four_decimal_score_matches": 24,
+      "full_score_hex_drift_queries": 0,
+      "label": "original_normal_api_vs_measured_pass_4",
+      "mismatches": 0,
+      "missing_queries": 0,
+      "ranked_id_source_matches": 24,
+      "semantic_matches": 24,
+      "status": "PASS",
+      "successful_pairs": 24,
+      "unexpected_left": [],
+      "unexpected_right": []
+    },
+    {
+      "expected_queries": 24,
+      "failed_or_invalid_pairs": 0,
+      "four_decimal_score_matches": 24,
+      "full_score_hex_drift_queries": 0,
+      "label": "original_normal_api_vs_measured_pass_5",
+      "mismatches": 0,
+      "missing_queries": 0,
+      "ranked_id_source_matches": 24,
+      "semantic_matches": 24,
+      "status": "PASS",
+      "successful_pairs": 24,
+      "unexpected_left": [],
+      "unexpected_right": []
+    }
+  ],
+  "within_host_status": "PASS"
+}

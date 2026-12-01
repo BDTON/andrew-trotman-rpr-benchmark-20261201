@@ -1,0 +1,18 @@
+{
+  "canonical_geometry_sha256": "c1d38a37ac5c9bbe02ce2477b7759b5ead96362234214ba98f5eff21a85ed5d1",
+  "canonical_records_sha256": "3f796bed71c470ad3a6b4e24c2e3ebee56a63b24626c6a227733e7bd3ec9e4ac",
+  "compressed_decoder": false,
+  "compressed_decoder_native_scalar_comparison": "Not applicable: no compressed decoder exists in this path.",
+  "configuration": "native",
+  "crypto": {
+    "original_fast_selftest": 1,
+    "role": "SHA-256/HMAC integrity and authentication, not index decompression. Search-only timing excludes admission/integrity.",
+    "x86_sha_extensions_selected": true
+  },
+  "geometry_point_count": 22945,
+  "index_format": "none; authenticated text snapshot and integer slot lists",
+  "nested_group_count": 14073,
+  "record_count": 8645,
+  "source_and_binary_verification": "Exact C ELF hash matches frozen executable and build receipt; runtime dispatch self-test passed.",
+  "whole_runtime_scalar_claim": false
+}

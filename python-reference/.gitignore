@@ -1,0 +1,6 @@
+data/
+verification/
+__pycache__/
+*.pyc
+engine-private/
+index/

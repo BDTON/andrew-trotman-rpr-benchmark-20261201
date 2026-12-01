@@ -1,0 +1,33 @@
+{
+  "files": {
+    "engine-private/ORIGINALS.json": "ce1eb27b5c14a3403c6bd36f564f42b2950d2e3ffea8e388aeecb7e36f18c4e5",
+    "engine-private/README.md": "7d4d20bb23841589deafaf9871945a38a073e4b5cd2f274b1ea3245c7d191920",
+    "engine-private/clock_support.py": "7852bacfadcbc932c1f15014638d695383689f46aeb56e0729eb1bdcdf3fe53b",
+    "engine-private/default-config.json": "5124dcb8b76eebe52afa42fce4cebdbf04521dd4e583581d7cc13e591cecb51a",
+    "engine-private/engine_driver.py": "0cafa78cbff962ba2ec5240f592c68416970d480aedc40f139a0940359c6b60b",
+    "engine-private/generate_instrumented.py": "750c0a93d5527e4e9fcd8f2d22295c7caab852bc9203f9b4759c04df4ab84f99",
+    "engine-private/instrumentation-provenance.json": "9687502b9fec4f8b83780f8a7b64f880fbe146df52eb285bb6446cc0b13ee260",
+    "engine-private/instrumentation.diff": "c11fced145b532b1100657739b24cfbcb1e83e124751151da7372260b63b9893",
+    "engine-private/instrumented_wavefront.py": "9c83c0ab36f88db9ca2cd2332bf339769d0b3517dff36bfe1e22b11c70e676ab",
+    "engine-private/mitre_document_search.py": "c638f9892940cdc169cc2bace96504823153de324796a07137e8a9cc2ba68d1e",
+    "engine-private/runtime_records.py": "aa7d92a31ddf676ec1a2374ff57ffebfecee91ed163ea6633a115948bb35ce8d",
+    "engine-private/tests/test_port.py": "d9c1d04de065c153abbb7f6278f5a14d6ed13282cedd5e9d93c4a718decdf46b",
+    "engine-private/vendor/__init__.py": "54f63307085effceea87a504dc731da1f13683e848a6f8e672e6be1a36211b76",
+    "engine-private/vendor/reference/__init__.py": "7cf424b2ac08248d7c781c8c9c6baddf54b28a8077014bc4f17570f87978ffa4",
+    "engine-private/vendor/reference/adaptive_mitre.py": "78d7f95efbf65c38d84dcee7b12ed78b3821f6add81145ce4a5f722df1413361",
+    "engine-private/vendor/reference/candidate_session.py": "c51f9fe0c8c166eb73e9f433fc8f4f4307d605713bf366f51c19d944f0d3359d",
+    "engine-private/vendor/reference/compact_scout.py": "c9fb22082f8765458c4db3ac99175dfbf1fb6c7de38b8412a6252be3839a94ad",
+    "engine-private/vendor/reference/global_scout.py": "fbf20be94dca2b3a86e69fcb0a2cab49d357a9d25039c03dfc0e943ca9e4a7b5",
+    "engine-private/vendor/reference/wavefront_rpr.py": "3f3e4654c694579d4348cec68508f44f0d9f92c2a845c3f0460f9ad7c655f01d"
+  },
+  "portable_index_files": {
+    "config.json": "5124dcb8b76eebe52afa42fce4cebdbf04521dd4e583581d7cc13e591cecb51a",
+    "index-build.json": "3572b4311128f53dfad8c40a05ea58eca7cd8867d3d0d73a305abc65f7bbd649",
+    "positions.json": "e05efc0696c8b6c3136f5983b3405e32ab1a5076b882fd6772d79ba2e0aadaee",
+    "store/adaptive.sqlite": "5fa99e81de873c697d6e11ebac701c0d5df1e22a31ff35daa5bc4f65957a7c93"
+  },
+  "public_engine_included": false,
+  "requirement": "Separately authorized exact private execution package, including the following original/derived engine files and frozen portable index. Source redistribution/public-disclosure clearance is unresolved. No substitute engine is supplied.",
+  "source_freeze_commit": "a1d7fe44c50a6c8edcf05aade61ad91f8429af31",
+  "source_freeze_sha256": "4c8b0ff3e9a10123db4648a855c3ee84a4ef78e369cfcea9630a81dcd189a37a"
+}

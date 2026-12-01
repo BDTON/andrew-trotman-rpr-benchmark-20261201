@@ -1,0 +1,26 @@
+{
+  "affinity": [
+    2
+  ],
+  "architecture": "x86_64",
+  "canonical_geometry_sha256": "c1d38a37ac5c9bbe02ce2477b7759b5ead96362234214ba98f5eff21a85ed5d1",
+  "canonical_records_sha256": "3f796bed71c470ad3a6b4e24c2e3ebee56a63b24626c6a227733e7bd3ec9e4ac",
+  "clock": "CLOCK_MONOTONIC_RAW",
+  "compiled_answer_cache_enabled": false,
+  "compiled_cache_hits": 0,
+  "compiler": "14.2.0",
+  "compressed_decoder": false,
+  "compression": "none; authenticated text snapshot and integer slot lists",
+  "crypto_fast_selftest": 1,
+  "crypto_sha_extensions": 1,
+  "engine": "recovered RPR3 C",
+  "geometry_points": 22945,
+  "groups": 14073,
+  "hash_cache": 0,
+  "index_mode": 1,
+  "kernel": "6.8.0-71-generic",
+  "native_timing_enabled": true,
+  "original_source_sha256": "c27151137d74b763869a6c867b6478814facc199f52d6486d3a1dd371610e5cf",
+  "packed_records": 1,
+  "records": 8645
+}

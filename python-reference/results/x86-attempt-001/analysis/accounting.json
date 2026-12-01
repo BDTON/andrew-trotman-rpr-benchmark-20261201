@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "all_completed_waves_quiescent": true,
+    "all_fields_retain_expected_source_count": true,
+    "all_required_clocks_present": true,
+    "all_results_complete": true,
+    "exact_event_pairs_and_order": true,
+    "exact_result_order_and_count": true,
+    "exact_timing_order_and_count": true,
+    "expected_passes_only": true,
+    "normal_api_all_queries_present": true,
+    "timing_status_matches_results": true
+  },
+  "done_events": 144,
+  "event_rows": 288,
+  "expected_attempts_including_warmup": 144,
+  "expected_measured_passes": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "expected_queries": 24,
+  "result_rows": 144,
+  "start_events": 144,
+  "status": "PASS",
+  "timing_rows": 144
+}

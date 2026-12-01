@@ -1,0 +1,12 @@
+{
+  "accounting": "PASS",
+  "cross_architecture_complete": false,
+  "cross_host_agreement": "NOT_RUN",
+  "cross_host_result_agreement_complete": false,
+  "native_host_identity_checked_here": false,
+  "note": "Native architecture and machine/index/decoder/page evidence are separately checked by the runner/report; result comparison alone cannot prove different native hosts.",
+  "quality": "COMPLETE",
+  "result_sets": 1,
+  "status": "PASS",
+  "within_host_agreement": "PASS"
+}

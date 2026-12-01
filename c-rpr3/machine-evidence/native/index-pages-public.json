@@ -1,0 +1,86 @@
+{
+  "complete_allocator_inventory": false,
+  "covering_mapping_count": 5,
+  "covering_mapping_kinds": {
+    "anonymous": 4,
+    "heap": 1
+  },
+  "cross_host_page_equality_established": false,
+  "fully_covered_range_count": 17169,
+  "huge_page_fields": {
+    "AnonHugePages": {
+      "invalid_value_count": 0,
+      "maximum_mapping_kb": 0,
+      "missing_mapping_count": 0,
+      "reported_mapping_count": 5,
+      "total_kb_across_covering_mappings": 0
+    },
+    "FilePmdMapped": {
+      "invalid_value_count": 0,
+      "maximum_mapping_kb": 0,
+      "missing_mapping_count": 0,
+      "reported_mapping_count": 5,
+      "total_kb_across_covering_mappings": 0
+    },
+    "Private_Hugetlb": {
+      "invalid_value_count": 0,
+      "maximum_mapping_kb": 0,
+      "missing_mapping_count": 0,
+      "reported_mapping_count": 5,
+      "total_kb_across_covering_mappings": 0
+    },
+    "Shared_Hugetlb": {
+      "invalid_value_count": 0,
+      "maximum_mapping_kb": 0,
+      "missing_mapping_count": 0,
+      "reported_mapping_count": 5,
+      "total_kb_across_covering_mappings": 0
+    },
+    "ShmemPmdMapped": {
+      "invalid_value_count": 0,
+      "maximum_mapping_kb": 0,
+      "missing_mapping_count": 0,
+      "reported_mapping_count": 5,
+      "total_kb_across_covering_mappings": 0
+    }
+  },
+  "input_hashes": {
+    "index_ranges_sha256": "b16dcb19dc993eb592c40853752053fa35f339fc2a321761fa1e899b483b303a",
+    "smaps_sha256": "1e6bc72f3e3819822dc658b79a81d39c9136fd5d0bdb1a8ce5532f57aa4ffe36"
+  },
+  "invalid_range_count": 0,
+  "limitations": [
+    "Page claims apply only to actual mappings overlapping recorded live index allocations.",
+    "Recorded spans omit allocator metadata, libc-owned storage and query scratch; they are not a complete process allocation inventory.",
+    "Registry spans cover active records and recorded lookup arrays; unused registry allocation capacity may be outside the recorded spans.",
+    "Mapping-level huge-page counters describe the whole covering mapping, which can also contain unrelated allocations.",
+    "This is one saved post-warm-up observation; it does not establish page sizes for another host or every later allocation."
+  ],
+  "page_size_fields": {
+    "KernelPageSize": {
+      "invalid_mapping_count": 0,
+      "mapping_counts_by_value": {
+        "4 kB": 5
+      },
+      "missing_mapping_count": 0
+    },
+    "MMUPageSize": {
+      "invalid_mapping_count": 0,
+      "mapping_counts_by_value": {
+        "4 kB": 5
+      },
+      "missing_mapping_count": 0
+    }
+  },
+  "process_identity_check": "consistent",
+  "range_size_sum_bytes": 19410826,
+  "ranges_overlapping_multiple_mappings": 0,
+  "recorded_range_count": 17169,
+  "saved_mapping_count": 14,
+  "schema": "rpr3-c-saved-index-pages-public-v1",
+  "status": "MAPPED",
+  "uncovered_range_count": 0,
+  "unique_recorded_bytes": 19410826,
+  "unique_uncovered_bytes": 0,
+  "valid_range_count": 17169
+}

@@ -1,0 +1,96 @@
+{
+  "attainable_index_ceiling": {
+    "mrr_at_10": 1.0,
+    "ndcg_at_10": 1.0,
+    "precision_at_10": 0.22083333333333333,
+    "recall_at_10": 1.0
+  },
+  "coverage": {
+    "distinct_judged_relevant_documents_in_index": 53,
+    "label_independent_distractor_documents": 459,
+    "quality_interpretation": "All public positives for the selected queries are preserved, with deterministic distractors. This validation collection is easier than full FiQA and its metrics are not comparable to standard full-corpus FiQA results.",
+    "queries_with_at_least_one_judged_relevant_document_in_index": 24,
+    "selected_query_positive_judgments": 53,
+    "selected_query_positive_judgments_in_index": 53,
+    "selected_query_positive_judgments_outside_index": 0
+  },
+  "failed_missing_queries_scored_zero": true,
+  "original_public_test_qrels_sha256": "6adc2a640dcdd22bb8b3858f89107adef2a7c3db20a63550dfa7a0f71e379e44",
+  "passes": [
+    {
+      "failed_or_missing": 0,
+      "mrr_at_10": 0.5962962962962963,
+      "ndcg_at_10": 0.5540282259236334,
+      "pass": 1,
+      "precision_at_10": 0.125,
+      "queries_expected": 24,
+      "queries_present": 24,
+      "queries_with_relevant_hit": 17,
+      "recall_at_10": 0.6160714285714286,
+      "relevant_hits_returned": 30
+    },
+    {
+      "failed_or_missing": 0,
+      "mrr_at_10": 0.5962962962962963,
+      "ndcg_at_10": 0.5540282259236334,
+      "pass": 2,
+      "precision_at_10": 0.125,
+      "queries_expected": 24,
+      "queries_present": 24,
+      "queries_with_relevant_hit": 17,
+      "recall_at_10": 0.6160714285714286,
+      "relevant_hits_returned": 30
+    },
+    {
+      "failed_or_missing": 0,
+      "mrr_at_10": 0.5962962962962963,
+      "ndcg_at_10": 0.5540282259236334,
+      "pass": 3,
+      "precision_at_10": 0.125,
+      "queries_expected": 24,
+      "queries_present": 24,
+      "queries_with_relevant_hit": 17,
+      "recall_at_10": 0.6160714285714286,
+      "relevant_hits_returned": 30
+    },
+    {
+      "failed_or_missing": 0,
+      "mrr_at_10": 0.5962962962962963,
+      "ndcg_at_10": 0.5540282259236334,
+      "pass": 4,
+      "precision_at_10": 0.125,
+      "queries_expected": 24,
+      "queries_present": 24,
+      "queries_with_relevant_hit": 17,
+      "recall_at_10": 0.6160714285714286,
+      "relevant_hits_returned": 30
+    },
+    {
+      "failed_or_missing": 0,
+      "mrr_at_10": 0.5962962962962963,
+      "ndcg_at_10": 0.5540282259236334,
+      "pass": 5,
+      "precision_at_10": 0.125,
+      "queries_expected": 24,
+      "queries_present": 24,
+      "queries_with_relevant_hit": 17,
+      "recall_at_10": 0.6160714285714286,
+      "relevant_hits_returned": 30
+    }
+  ],
+  "protocol": "andrew-radial-rpr-fiqa-validation-512x24-v1",
+  "qrels_sha256": "4a3d4734035bb08a85277d439bca3af250ab4347bf5019a813002eacda98803c",
+  "raw_results_sha256": "fa08be7fbffcf33c4cb295b4e1c80d6fe9a3d805f2fc0362c386b901e058f179",
+  "scope": "Declared relevance-preserving FiQA-24/512 validation cohort. All positives plus deterministic distractors; easier than full FiQA and not comparable to standard full-corpus scores.",
+  "self_test": {
+    "checks": [
+      "known binary rank-two example",
+      "known graded relevance example",
+      "empty response",
+      "duplicate rejection"
+    ],
+    "status": "PASS"
+  },
+  "status": "COMPLETE",
+  "top_k": 10
+}

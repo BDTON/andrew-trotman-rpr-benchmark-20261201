@@ -1,0 +1,18 @@
+{
+  "actual_zlib_decompressobj_calls": 0,
+  "canonical_field_sha256": "cd249677c6b5f6c3880211c493b9b772413d5131f9d15f368a33dfb5b4d99510",
+  "canonical_sources_sha256": "0c1087391b485d18ae4259b1186628dbd2be72d8a17a44375179cecf19ecfe14",
+  "compressed_postings_decoder": false,
+  "decoder_path": "verify_original -> _decode_record -> inflate_payload(raw canonical UTF-8 JSON); no compressed decoder invoked",
+  "scalar_configuration": "not_applicable_no_compressed_index_decoder",
+  "search_index_format": "Python field tuple, per-mite frozenset vocabularies, document-frequency Counter, frozen binary64 2D positions",
+  "source_count": 512,
+  "source_payload_counts": {
+    "other": 0,
+    "raw_json": 512,
+    "zlib": 0
+  },
+  "source_validation": "All active originals decoded and original payload/source hashes, identity, version and canonical bytes verified outside timing",
+  "sqlite_page_size_bytes": 4096,
+  "sqlite_page_size_is_linux_mapping_page_size": false
+}

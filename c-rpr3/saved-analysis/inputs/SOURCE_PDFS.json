@@ -1,0 +1,38 @@
+[
+  {
+    "data_through": "November 2011",
+    "issue": "January 2012",
+    "pages": 191,
+    "publication": "U.S. Energy Information Administration, Electric Power Monthly",
+    "sha256": "9f54f517df51b704a38a720d7c8e00d0e4ee32a2e0e798f98cc691a94e6c3864",
+    "source_id": "epm-2012-01-novdata",
+    "url": "https://www.eia.gov/electricity/monthly/archive/January2012%28Nov%29.pdf"
+  },
+  {
+    "data_through": "October 2011",
+    "issue": "January 2012",
+    "pages": 189,
+    "publication": "U.S. Energy Information Administration, Electric Power Monthly",
+    "sha256": "06c7dd76bebc2daa3f35ec987c85158a82a50665ddb6511ff09bc81e691f5b6a",
+    "source_id": "epm-2012-01-octdata",
+    "url": "https://www.eia.gov/electricity/monthly/archive/January2012.pdf"
+  },
+  {
+    "data_through": "October 2012",
+    "issue": "December 2012",
+    "pages": 189,
+    "publication": "U.S. Energy Information Administration, Electric Power Monthly",
+    "sha256": "9b66ca04d3f860e963144b9e1e738d72aac4e6355b3004590a7d59eaa55af70b",
+    "source_id": "epm-2012-12",
+    "url": "https://www.eia.gov/electricity/monthly/archive/december2012.pdf"
+  },
+  {
+    "data_through": "November 2012",
+    "issue": "January 2013",
+    "pages": 190,
+    "publication": "U.S. Energy Information Administration, Electric Power Monthly",
+    "sha256": "49ed8300a3285e8f76f61bb142b4acfc36ca9422c46d944ffb32f634466a4bed",
+    "source_id": "epm-2013-01",
+    "url": "https://www.eia.gov/electricity/monthly/archive/january2013.pdf"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "schema": "public-eia-source-kit-allowlist-v1",
+  "status": "PASS",
+  "files": {
+    "README.md": {
+      "bytes": 2164,
+      "sha256": "1c73c0da3df3e24780f5d58a60f25fea1fdf3a19f3e6e35b3dc10c46f18ed980"
+    },
+    "SHA256SUMS.sources.txt": {
+      "bytes": 334,
+      "sha256": "0cc1434ad33284078199187b62753882b7b907f64ed278c83d475eef9c7dd708"
+    },
+    "SOURCE_REUSE.md": {
+      "bytes": 1844,
+      "sha256": "95bd39ba01178f5c6571ae35e6dc2f0344a4dda3d72827e2a9349971e830b79f"
+    },
+    "download_public_sources.py": {
+      "bytes": 2356,
+      "sha256": "d3378c95d20fd775010f1891d3ad635137f4ea0d1e424b77ca413bf00b146b89"
+    },
+    "official-input-manifest.json": {
+      "bytes": 2644,
+      "sha256": "1866c0f83fe7840a46c37543a098aa08f5eec68c9c94526b613e05183113ad89"
+    },
+    "source-provenance.json": {
+      "bytes": 4695,
+      "sha256": "15fcc55e391119b315f2a325cd1750d1fe8ac6fe95338a0a93ed9fbe6d2821bd"
+    }
+  },
+  "no_engine_workload_executed": true,
+  "no_source_fixture_copied": true,
+  "total_content_bytes": 14037
+}

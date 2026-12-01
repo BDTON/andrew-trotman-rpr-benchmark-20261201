@@ -1,0 +1,314 @@
+{
+  "case_variants": {
+    "duplicates": 15,
+    "one-denied": 10,
+    "one-removed": 10,
+    "single-source": 20,
+    "two-edition-revised": 30,
+    "two-edition-unchanged": 30
+  },
+  "compiler_semantics": "Original compile_heldout function and original AT/COVER_PARAM constants; prepared raw questions equal all100 saved original RPR3 calls",
+  "compiler_source_sha256": "d3c10bfcbd42fe908bf60cb1e937ced3bdf3e38e973dc5ec5d2a3de4ef6bbfc6",
+  "distinct_base_rows_indexed": 8585,
+  "dropped_records_beyond_declared_removed_cases": 0,
+  "empty_text_records": 0,
+  "engine": "original C RPR3; source and build frozen separately",
+  "engine_query_count": 100,
+  "exact_copy_records": 60,
+  "files": {
+    "compiled-cases.jsonl": {
+      "bytes": 45239,
+      "sha256": "f5923e6bb4b5af0e6cd0dd5b1673d2c08f1ba1974772392eab2d9494726164f8"
+    },
+    "evaluation-input.json": {
+      "bytes": 1755,
+      "sha256": "75a3364629c1c25e51071c7314e7bf6860f34dee9756a625d7ed670c7b9b0e49"
+    },
+    "index/catalog.json": {
+      "bytes": 279963,
+      "sha256": "a3d00a899e95b045737762b3bf4a4d0abc0ccac08a22ad95cb249a0ed28dee70"
+    },
+    "index/geometry.txt": {
+      "bytes": 200207,
+      "sha256": "d5cc5afedd988e3794703100e2929c183ce178fc4a637b1dc648c21b80396ed1"
+    },
+    "index/geometry.txt.sig": {
+      "bytes": 64,
+      "sha256": "3b7b37113d8aa6d154dfb6ad768944b04cbb312833c0a7ad0e9e16c7ba679e05"
+    },
+    "index/key.bin": {
+      "bytes": 32,
+      "sha256": "c4913585e699a7d9275e8c4265495bf5b529ad52fdb0a66f540cab843885422f"
+    },
+    "index/placement.json": {
+      "bytes": 425447,
+      "sha256": "78e3c30076b3d0d839b0685e06c1015f013cec1ad091f0c797af71e74f198db6"
+    },
+    "index/registry.tsv": {
+      "bytes": 880737,
+      "sha256": "d63ac0a8789496d7c9dd3faa7fc49e25178fb60d038fc70b822828f009fa36ca"
+    },
+    "index/registry.tsv.sig": {
+      "bytes": 64,
+      "sha256": "3fb045ed38f842c0cf795edcd280900f25ec9e44f1ba27bf8b9b3abe73d4c73b"
+    },
+    "index/snapshot.txt": {
+      "bytes": 6365132,
+      "sha256": "b2416a1af463dac5d00440805a9f62ef60a9b1f6e39c5cacc5f333e5a4629a17"
+    },
+    "index/snapshot.txt.sig": {
+      "bytes": 64,
+      "sha256": "3e6dac78f1023aa34b292ec49797b206531f049af10c2af73c718bc899ac8e08"
+    },
+    "oracle/export-correction-receipt.json": {
+      "bytes": 552,
+      "sha256": "2ff49bed7b862f1fa3c677754ca9f937399fd86e6f42916447463da7e75e7119"
+    },
+    "oracle/keyed-cases-eia.json": {
+      "bytes": 120271,
+      "sha256": "7541ee6a79cb78b65fa5be52b6d5b6ed78c14fa3a31827c9dbd03f9cc29aad36"
+    },
+    "oracle/passages.jsonl": {
+      "bytes": 8259739,
+      "sha256": "c9f4c9a52892b91116718e4897f9e10265bbd9e314b8107129ff92b721ead5c2"
+    },
+    "oracle/queries.jsonl": {
+      "bytes": 105660,
+      "sha256": "6b1fd886d80fa533050e2a7b856711e1ea8acd8c7f3707912a8b771537fe6697"
+    },
+    "orders/pass-1-all-cases.jsonl": {
+      "bytes": 22310,
+      "sha256": "1d72ba0d9a6c421becca66c57b93ff497c1aec3d387012d6db81128e129e727e"
+    },
+    "orders/pass-1.tsv": {
+      "bytes": 28652,
+      "sha256": "4994efd87efa983e6c924138a9729f90cd7984dd8527c0dc05d59566a6d60550"
+    },
+    "orders/pass-2-all-cases.jsonl": {
+      "bytes": 22310,
+      "sha256": "0e77b03be4e8c37e97fac5d6974911ff640566b7311b17d354977ce9be7fcbea"
+    },
+    "orders/pass-2.tsv": {
+      "bytes": 28652,
+      "sha256": "f5b347ed8d84a5ab3401c39169bd2d10a3a09c655304efed4b062c218b45e575"
+    },
+    "orders/pass-3-all-cases.jsonl": {
+      "bytes": 22310,
+      "sha256": "3c195e1db20eaee28a4e08f0233f78f8ca04e5beda2fcb129f632cd438d5515f"
+    },
+    "orders/pass-3.tsv": {
+      "bytes": 28652,
+      "sha256": "77f273d4e3be98013f0a0fc1d4f2227b052803e49e3014adb18b799bd34db8e1"
+    },
+    "orders/pass-4-all-cases.jsonl": {
+      "bytes": 22310,
+      "sha256": "821f96065e80e036ffa873eeead3b51f01de71d875593989f2229ff88d56579b"
+    },
+    "orders/pass-4.tsv": {
+      "bytes": 28652,
+      "sha256": "09e7cc3c62b9a981ea6e03a546110063c45e86caaebfbdbcaf073e7763a8982e"
+    },
+    "orders/pass-5-all-cases.jsonl": {
+      "bytes": 22310,
+      "sha256": "fa1aab7c5cd92bbdf5a35cb049b6ef26edaa1e18ddd5ab3f488973d4ac0ad901"
+    },
+    "orders/pass-5.tsv": {
+      "bytes": 28652,
+      "sha256": "bf9093d9f1628c36f4b92ed1be86d457f640abefe34b26620e2809e6c46b4437"
+    },
+    "orders/warmup-all-cases.jsonl": {
+      "bytes": 22080,
+      "sha256": "e9c2cef42024023b8bfdae2d90b81b8642a83d1046bb1fceb7bd5636c2a10438"
+    },
+    "orders/warmup.tsv": {
+      "bytes": 28652,
+      "sha256": "b73cb72e488b20aebb637cd4b8f9413464cfda1e54bb5665ab907d931221d538"
+    },
+    "pre-search-outcomes.jsonl": {
+      "bytes": 32695,
+      "sha256": "7d2aa627d625cd6e082071c7d3a4ebd7b9613efc79f9f1bb133d0f151145a1f9"
+    },
+    "source-map.jsonl": {
+      "bytes": 5054076,
+      "sha256": "74edff6b97b5b671bb809991490f3252b83555451203d4f9b7ceb61683d80a5c"
+    },
+    "sources.json": {
+      "bytes": 1602,
+      "sha256": "ad4168e33aeda0ec760a24411fe164f58efbb3cc15d635854280a37d4a4e2f5f"
+    }
+  },
+  "fixture_key": {
+    "old_keys_copied_into_prepared_output": false,
+    "purpose": "deterministic benchmark-only test key, not valid for any production service",
+    "sha256": "c4913585e699a7d9275e8c4265495bf5b529ad52fdb0a66f540cab843885422f"
+  },
+  "full_text_utf8_bytes": 4242640,
+  "geometry_positions": 22945,
+  "index_bytes_identity": {
+    "geometry.txt": true,
+    "registry.tsv": true,
+    "snapshot.txt": true
+  },
+  "logical_table_section_label_keys": 5561,
+  "maximum_text_utf8_bytes": 780,
+  "measured_passes": 5,
+  "orders": [
+    {
+      "cases": 115,
+      "clarifications": 15,
+      "engine_requests": 100,
+      "pass": 0,
+      "phase": "warmup",
+      "request_file": "orders/warmup.tsv",
+      "seed": null,
+      "sha256": "b73cb72e488b20aebb637cd4b8f9413464cfda1e54bb5665ab907d931221d538"
+    },
+    {
+      "cases": 115,
+      "clarifications": 15,
+      "engine_requests": 100,
+      "pass": 1,
+      "phase": "measured",
+      "request_file": "orders/pass-1.tsv",
+      "seed": 20261201,
+      "sha256": "4994efd87efa983e6c924138a9729f90cd7984dd8527c0dc05d59566a6d60550"
+    },
+    {
+      "cases": 115,
+      "clarifications": 15,
+      "engine_requests": 100,
+      "pass": 2,
+      "phase": "measured",
+      "request_file": "orders/pass-2.tsv",
+      "seed": 20261202,
+      "sha256": "f5b347ed8d84a5ab3401c39169bd2d10a3a09c655304efed4b062c218b45e575"
+    },
+    {
+      "cases": 115,
+      "clarifications": 15,
+      "engine_requests": 100,
+      "pass": 3,
+      "phase": "measured",
+      "request_file": "orders/pass-3.tsv",
+      "seed": 20261203,
+      "sha256": "77f273d4e3be98013f0a0fc1d4f2227b052803e49e3014adb18b799bd34db8e1"
+    },
+    {
+      "cases": 115,
+      "clarifications": 15,
+      "engine_requests": 100,
+      "pass": 4,
+      "phase": "measured",
+      "request_file": "orders/pass-4.tsv",
+      "seed": 20261204,
+      "sha256": "09e7cc3c62b9a981ea6e03a546110063c45e86caaebfbdbcaf073e7763a8982e"
+    },
+    {
+      "cases": 115,
+      "clarifications": 15,
+      "engine_requests": 100,
+      "pass": 5,
+      "phase": "measured",
+      "request_file": "orders/pass-5.tsv",
+      "seed": 20261205,
+      "sha256": "bf9093d9f1628c36f4b92ed1be86d457f640abefe34b26620e2809e6c46b4437"
+    }
+  ],
+  "original_extracted_rows": 8595,
+  "original_signatures_verified": {
+    "geometry.txt": true,
+    "registry.tsv": true,
+    "snapshot.txt": true
+  },
+  "pre_search_clarifications": 15,
+  "projection": "edition/header + PDF page + table title + units + section heading + column header words + complete extracted row tokens; not complete PDF or raw layout",
+  "projection_reconstruction_exact": true,
+  "public_projection": {
+    "original_manifest_sha256": "b754de26849b43b245ee036a38ddec6623e330ba6e10d4fb374e79138e3971c3",
+    "reason": "The deterministic nonsecret test-key recipe is withheld consistently with this public package key boundary; all execution input hashes are unchanged.",
+    "removed_fields": [
+      "fixture_key.recipe"
+    ]
+  },
+  "quality_baseline_receipt_only": {
+    "description": "Recovered prior Windows output; not a new benchmark measurement",
+    "engine_executed_cases": 100,
+    "executed_oracle_failures": 1,
+    "oracle_pass": 99,
+    "pre_search_clarifications": 15,
+    "total_cases": 115
+  },
+  "query_count": 115,
+  "query_order": "All 115 qids sorted UTF-8 byte order for warmup; each pass shuffles the complete 115-case list using stated Python random.Random seed, then filters original caller clarification outcomes without reordering engine requests",
+  "record_count": 8645,
+  "record_hash_mismatches": 0,
+  "removed_rows": 10,
+  "result_rule": "Unchanged original RPR3 exact-key engine packet, claims, citations, raw arrival order and completion semantics; no new IR hit cap, ranker, or score rounding",
+  "schema": "andrew-rpr3-eia-workload-v1",
+  "seeds": [
+    20261201,
+    20261202,
+    20261203,
+    20261204,
+    20261205
+  ],
+  "snapshot_text_matches_frozen_passages_exact": true,
+  "source_pdfs": {
+    "epm-2012-01-novdata": {
+      "bytes": 3089426,
+      "cover": "January 2012",
+      "data_through": "November 2011",
+      "file": "January2012(Nov).pdf",
+      "pages": 191,
+      "retrieved_utc": "2026-11-30T14:45:14Z",
+      "sha256": "9f54f517df51b704a38a720d7c8e00d0e4ee32a2e0e798f98cc691a94e6c3864",
+      "source_id": "epm-2012-01-novdata",
+      "url": "https://www.eia.gov/electricity/monthly/archive/January2012%28Nov%29.pdf"
+    },
+    "epm-2012-01-octdata": {
+      "bytes": 3068364,
+      "cover": "January 2012",
+      "data_through": "October 2011",
+      "file": "January2012.pdf",
+      "pages": 189,
+      "retrieved_utc": "2026-11-30T14:45:14Z",
+      "sha256": "06c7dd76bebc2daa3f35ec987c85158a82a50665ddb6511ff09bc81e691f5b6a",
+      "source_id": "epm-2012-01-octdata",
+      "url": "https://www.eia.gov/electricity/monthly/archive/January2012.pdf"
+    },
+    "epm-2012-12": {
+      "bytes": 4649313,
+      "cover": "December 2012",
+      "data_through": "October 2012",
+      "file": "december2012.pdf",
+      "pages": 189,
+      "retrieved_utc": "2026-11-30T14:45:14Z",
+      "sha256": "9b66ca04d3f860e963144b9e1e738d72aac4e6355b3004590a7d59eaa55af70b",
+      "source_id": "epm-2012-12",
+      "url": "https://www.eia.gov/electricity/monthly/archive/december2012.pdf"
+    },
+    "epm-2013-01": {
+      "bytes": 4731304,
+      "cover": "January 2013",
+      "data_through": "November 2012",
+      "file": "january2013.pdf",
+      "pages": 190,
+      "retrieved_utc": "2026-11-30T14:45:14Z",
+      "sha256": "49ed8300a3285e8f76f61bb142b4acfc36ca9422c46d944ffb32f634466a4bed",
+      "source_id": "epm-2013-01",
+      "url": "https://www.eia.gov/electricity/monthly/archive/january2013.pdf"
+    }
+  },
+  "source_provenance": "Every frozen passage carries full original PDF SHA256, one-based PDF page and row bounding box; source-map adds URL; projection is checked against original extracted rows",
+  "source_record_counts": {
+    "epm-2012-01-novdata": 2086,
+    "epm-2012-01-octdata": 2114,
+    "epm-2012-12": 2219,
+    "epm-2013-01": 2226
+  },
+  "task": "existing exact-key structured EIA table-row claims/citations; not ranked full-text IR",
+  "timings_observed_during_preparation": false,
+  "top_k": null,
+  "truncated_records": 0,
+  "warmup_full_passes": 1
+}

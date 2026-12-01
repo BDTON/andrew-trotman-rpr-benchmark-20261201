@@ -1,0 +1,32 @@
+{
+  "engine_language": "C",
+  "native_runtime": "Linux ELF64, one pinned thread",
+  "c_compiler_used": "gcc (Debian 14.2.0-19) 14.2.0",
+  "c_flags": [
+    "-O2",
+    "-std=gnu11",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-Iport/compat",
+    "-static"
+  ],
+  "link_flags": [
+    "-lm",
+    "-lpthread"
+  ],
+  "portable_crypto_define": "RPR3_PORTABLE_CRYPTO=1",
+  "build_libc": "glibc 2.41 (static build environment)",
+  "runtime_os_libc": "glibc 2.39, not a dynamic dependency of the static executable",
+  "python_used_on_native_host": "3.12.3; orchestration and saved-output evaluation only",
+  "public_python_dependencies": "Python standard library only; no pip installs",
+  "arm_build_requirements": [
+    "native Linux aarch64",
+    "GCC",
+    "binutils/readelf/nm/objdump",
+    "static libc/libm/pthread development files"
+  ],
+  "arm_build_completed": false,
+  "architecture_specific_options": "Native x86 SHA instructions only in integrity code; portable SHA forced in second binary. No -march=native and no -ffast-math.",
+  "network_during_search": false,
+  "model_services_or_weights": false
+}

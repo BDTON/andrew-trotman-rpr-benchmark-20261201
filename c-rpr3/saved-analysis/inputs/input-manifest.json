@@ -1,0 +1,48 @@
+{
+  "absent": [
+    "original question text",
+    "private compiler",
+    "engine source",
+    "engine binary",
+    "geometry coordinates",
+    "snapshot",
+    "registry",
+    "signing keys",
+    "input signatures"
+  ],
+  "clarifications_per_pass": 15,
+  "files": {
+    "SOURCE_PDFS.json": {
+      "bytes": 1504,
+      "sha256": "4fcd77c8f7026c603f871be77463b736b90c64628e163ac146d51205d8e647d4"
+    },
+    "case-facts.jsonl": {
+      "bytes": 69663,
+      "sha256": "20df6a3f00de5acb56d47ded80fc4a87231476f00192c08a82e5766ba0886b8c"
+    },
+    "case-orders.jsonl": {
+      "bytes": 101350,
+      "sha256": "9e8b41d13fd242b846344e8be41027572970fdd0655629657294a48bb4cfcc4a"
+    },
+    "source-facts.jsonl": {
+      "bytes": 4938034,
+      "sha256": "ad569502c3a5082c55064b34dfa33092b0040451b62bcf009a6cb0d90ca28828"
+    }
+  },
+  "measured_passes": 5,
+  "origin_execution_input_manifest_sha256": "b754de26849b43b245ee036a38ddec6623e330ba6e10d4fb374e79138e3971c3",
+  "original_case_count": 115,
+  "requests_per_pass": 100,
+  "schema": "public-c-rpr3-factual-evidence-v1",
+  "scope": "New factual constraints for saved-output summary verification. Original question wording, original custom oracle files, natural-language compiler and search implementation are not included or independently replayed.",
+  "seeds": [
+    20261201,
+    20261202,
+    20261203,
+    20261204,
+    20261205
+  ],
+  "source_projection": "Factual row/claim identities and source locators derived from the frozen evaluation records; newly written case labels. Opaque geometry slot IDs are tie identities, not coordinates.",
+  "source_records": 8645,
+  "warmup_passes": 1
+}

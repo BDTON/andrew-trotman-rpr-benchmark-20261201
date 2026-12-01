@@ -1,0 +1,800 @@
+{
+  "comparison": {
+    "architecture_comparison_proven": false,
+    "attempts": [],
+    "compared_attempts_including_warmup": 600,
+    "mismatches_or_missing": 0,
+    "same_directory": false,
+    "status": "PASS"
+  },
+  "input_manifest_sha256": "d9dd7363afc4a1aa4b63af1efe2a5b6e99576d10b81feb9ae1416fb8829cc4a3",
+  "other": {
+    "errors": [],
+    "event_rows": 1200,
+    "execution_failures": 0,
+    "expected_reference_queries": 100,
+    "factual_case_summary": [
+      {
+        "all_cases": 115,
+        "clarifications": 15,
+        "compiled_cases": 100,
+        "execution_failures": 0,
+        "factual_matches": 99,
+        "factual_matches_per_all_cases": 0.8608695652173913,
+        "factual_matches_per_compiled_cases": 0.99,
+        "factual_mismatches": 1,
+        "invalid_evidence": 0,
+        "missing_attempts": 0,
+        "pass": 1
+      },
+      {
+        "all_cases": 115,
+        "clarifications": 15,
+        "compiled_cases": 100,
+        "execution_failures": 0,
+        "factual_matches": 99,
+        "factual_matches_per_all_cases": 0.8608695652173913,
+        "factual_matches_per_compiled_cases": 0.99,
+        "factual_mismatches": 1,
+        "invalid_evidence": 0,
+        "missing_attempts": 0,
+        "pass": 2
+      },
+      {
+        "all_cases": 115,
+        "clarifications": 15,
+        "compiled_cases": 100,
+        "execution_failures": 0,
+        "factual_matches": 99,
+        "factual_matches_per_all_cases": 0.8608695652173913,
+        "factual_matches_per_compiled_cases": 0.99,
+        "factual_mismatches": 1,
+        "invalid_evidence": 0,
+        "missing_attempts": 0,
+        "pass": 3
+      },
+      {
+        "all_cases": 115,
+        "clarifications": 15,
+        "compiled_cases": 100,
+        "execution_failures": 0,
+        "factual_matches": 99,
+        "factual_matches_per_all_cases": 0.8608695652173913,
+        "factual_matches_per_compiled_cases": 0.99,
+        "factual_mismatches": 1,
+        "invalid_evidence": 0,
+        "missing_attempts": 0,
+        "pass": 4
+      },
+      {
+        "all_cases": 115,
+        "clarifications": 15,
+        "compiled_cases": 100,
+        "execution_failures": 0,
+        "factual_matches": 99,
+        "factual_matches_per_all_cases": 0.8608695652173913,
+        "factual_matches_per_compiled_cases": 0.99,
+        "factual_mismatches": 1,
+        "invalid_evidence": 0,
+        "missing_attempts": 0,
+        "pass": 5
+      }
+    ],
+    "factual_wrong_answer_unique_cases": [
+      "h051-two-edition-unchanged"
+    ],
+    "fetch_unverifiable_attempts": [],
+    "latency": {
+      "all_recorded_attempts_including_failures": {
+        "admission_ns": {
+          "maximum_ns": 19360,
+          "median_ns": 4131.0,
+          "minimum_ns": 1880,
+          "n": 500,
+          "p95_ns": 12110,
+          "p99_ns": 12240
+        },
+        "fetch_ns": {
+          "maximum_ns": 280,
+          "median_ns": 60.0,
+          "minimum_ns": 29,
+          "n": 500,
+          "p95_ns": 169,
+          "p99_ns": 181
+        },
+        "rpr_completion_ns": {
+          "maximum_ns": 20819,
+          "median_ns": 4739.0,
+          "minimum_ns": 2311,
+          "n": 500,
+          "p95_ns": 13291,
+          "p99_ns": 13640
+        },
+        "search_ns": {
+          "maximum_ns": 9779,
+          "median_ns": 620.0,
+          "minimum_ns": 330,
+          "n": 500,
+          "p95_ns": 1230,
+          "p99_ns": 1480
+        }
+      },
+      "execution_failures": 0,
+      "expected_measured_attempts": 500,
+      "passes": [
+        {
+          "admission_ns": {
+            "maximum_ns": 13140,
+            "median_ns": 4189.5,
+            "minimum_ns": 1930,
+            "n": 100,
+            "p95_ns": 12240,
+            "p99_ns": 12391
+          },
+          "fetch_ns": {
+            "maximum_ns": 280,
+            "median_ns": 60.0,
+            "minimum_ns": 30,
+            "n": 100,
+            "p95_ns": 170,
+            "p99_ns": 221
+          },
+          "pass": 1,
+          "rpr_completion_ns": {
+            "maximum_ns": 15620,
+            "median_ns": 4849.5,
+            "minimum_ns": 2430,
+            "n": 100,
+            "p95_ns": 13541,
+            "p99_ns": 13760
+          },
+          "search_ns": {
+            "maximum_ns": 2480,
+            "median_ns": 650.0,
+            "minimum_ns": 350,
+            "n": 100,
+            "p95_ns": 1360,
+            "p99_ns": 1490
+          }
+        },
+        {
+          "admission_ns": {
+            "maximum_ns": 19360,
+            "median_ns": 4139.5,
+            "minimum_ns": 1880,
+            "n": 100,
+            "p95_ns": 12169,
+            "p99_ns": 12210
+          },
+          "fetch_ns": {
+            "maximum_ns": 200,
+            "median_ns": 60.0,
+            "minimum_ns": 29,
+            "n": 100,
+            "p95_ns": 169,
+            "p99_ns": 171
+          },
+          "pass": 2,
+          "rpr_completion_ns": {
+            "maximum_ns": 20819,
+            "median_ns": 4729.5,
+            "minimum_ns": 2320,
+            "n": 100,
+            "p95_ns": 13339,
+            "p99_ns": 20680
+          },
+          "search_ns": {
+            "maximum_ns": 9779,
+            "median_ns": 620.0,
+            "minimum_ns": 330,
+            "n": 100,
+            "p95_ns": 1211,
+            "p99_ns": 1930
+          }
+        },
+        {
+          "admission_ns": {
+            "maximum_ns": 12200,
+            "median_ns": 4129.0,
+            "minimum_ns": 1901,
+            "n": 100,
+            "p95_ns": 12080,
+            "p99_ns": 12149
+          },
+          "fetch_ns": {
+            "maximum_ns": 210,
+            "median_ns": 60.0,
+            "minimum_ns": 30,
+            "n": 100,
+            "p95_ns": 160,
+            "p99_ns": 180
+          },
+          "pass": 3,
+          "rpr_completion_ns": {
+            "maximum_ns": 13400,
+            "median_ns": 4730.0,
+            "minimum_ns": 2311,
+            "n": 100,
+            "p95_ns": 13280,
+            "p99_ns": 13389
+          },
+          "search_ns": {
+            "maximum_ns": 8990,
+            "median_ns": 620.0,
+            "minimum_ns": 339,
+            "n": 100,
+            "p95_ns": 1200,
+            "p99_ns": 1290
+          }
+        },
+        {
+          "admission_ns": {
+            "maximum_ns": 12149,
+            "median_ns": 4130.0,
+            "minimum_ns": 1890,
+            "n": 100,
+            "p95_ns": 12050,
+            "p99_ns": 12120
+          },
+          "fetch_ns": {
+            "maximum_ns": 180,
+            "median_ns": 60.0,
+            "minimum_ns": 29,
+            "n": 100,
+            "p95_ns": 160,
+            "p99_ns": 180
+          },
+          "pass": 4,
+          "rpr_completion_ns": {
+            "maximum_ns": 13379,
+            "median_ns": 4735.0,
+            "minimum_ns": 2380,
+            "n": 100,
+            "p95_ns": 13211,
+            "p99_ns": 13370
+          },
+          "search_ns": {
+            "maximum_ns": 1290,
+            "median_ns": 610.0,
+            "minimum_ns": 340,
+            "n": 100,
+            "p95_ns": 1200,
+            "p99_ns": 1251
+          }
+        },
+        {
+          "admission_ns": {
+            "maximum_ns": 12150,
+            "median_ns": 4120.0,
+            "minimum_ns": 1889,
+            "n": 100,
+            "p95_ns": 12080,
+            "p99_ns": 12120
+          },
+          "fetch_ns": {
+            "maximum_ns": 181,
+            "median_ns": 59.0,
+            "minimum_ns": 40,
+            "n": 100,
+            "p95_ns": 170,
+            "p99_ns": 180
+          },
+          "pass": 5,
+          "rpr_completion_ns": {
+            "maximum_ns": 13350,
+            "median_ns": 4720.0,
+            "minimum_ns": 2339,
+            "n": 100,
+            "p95_ns": 13200,
+            "p99_ns": 13340
+          },
+          "search_ns": {
+            "maximum_ns": 1271,
+            "median_ns": 610.0,
+            "minimum_ns": 339,
+            "n": 100,
+            "p95_ns": 1160,
+            "p99_ns": 1250
+          }
+        }
+      ],
+      "pooled": {
+        "admission_ns": {
+          "maximum_ns": 19360,
+          "median_ns": 4131.0,
+          "minimum_ns": 1880,
+          "n": 500,
+          "p95_ns": 12110,
+          "p99_ns": 12240
+        },
+        "fetch_ns": {
+          "maximum_ns": 280,
+          "median_ns": 60.0,
+          "minimum_ns": 29,
+          "n": 500,
+          "p95_ns": 169,
+          "p99_ns": 181
+        },
+        "rpr_completion_ns": {
+          "maximum_ns": 20819,
+          "median_ns": 4739.0,
+          "minimum_ns": 2311,
+          "n": 500,
+          "p95_ns": 13291,
+          "p99_ns": 13640
+        },
+        "search_ns": {
+          "maximum_ns": 9779,
+          "median_ns": 620.0,
+          "minimum_ns": 330,
+          "n": 500,
+          "p95_ns": 1230,
+          "p99_ns": 1480
+        }
+      },
+      "raw_attempts_discarded": 0,
+      "recorded_measured_attempts": 500,
+      "stability": {
+        "admission_ns": {
+          "max_min_ratio": 1.0157676348547717,
+          "pass_p95_ns": [
+            12240,
+            12169,
+            12080,
+            12050,
+            12080
+          ],
+          "spread_percent": 1.5767634854771728,
+          "stable_within_ten_percent": true
+        },
+        "fetch_ns": {
+          "max_min_ratio": 1.0625,
+          "pass_p95_ns": [
+            170,
+            169,
+            160,
+            160,
+            170
+          ],
+          "spread_percent": 6.25,
+          "stable_within_ten_percent": true
+        },
+        "rpr_completion_ns": {
+          "max_min_ratio": 1.0258333333333334,
+          "pass_p95_ns": [
+            13541,
+            13339,
+            13280,
+            13211,
+            13200
+          ],
+          "spread_percent": 2.5833333333333375,
+          "stable_within_ten_percent": true
+        },
+        "search_ns": {
+          "max_min_ratio": 1.1724137931034482,
+          "pass_p95_ns": [
+            1360,
+            1211,
+            1200,
+            1200,
+            1160
+          ],
+          "spread_percent": 17.24137931034482,
+          "stable_within_ten_percent": false
+        }
+      }
+    },
+    "native_machine_identity_proven_here": false,
+    "raw_files_sha256": {
+      "attempt-events.jsonl": "05f4911ed8609fadbfb751117aa2a3bf2825c71028a5b58d8e73f198e288a87d",
+      "original-equivalence.jsonl": "85ddaf7e50861f6f957b9e49dd875050e1369fce875642b7d932b3804191933c",
+      "original-results.jsonl": "aabb7809260114cd31481c1c033bf41de949331611fcd314b6ce941b5af03b98",
+      "results.jsonl": "9b741d30eb36b8a39f784a1b43ff78a80cc2c05166babff84394cfeef2316813",
+      "run.json": "ae7423994f0bb64bf97e6b61de0d2285296196e96dac9a23491a0cc355612a41",
+      "runtime.json": "b240aa47582c52a6b094b6f37d328bd3586b2b7b39f6d586c47b4a6ec208cc30",
+      "timings.csv": "ef687e99e49cf104d0b08b71526edd3690ccdc1c3e3814ea6b0c2f7111af955a"
+    },
+    "reference_queries": 100,
+    "repeat_differences": 0,
+    "result_rows": 600,
+    "runtime_architecture_label": "x86_64",
+    "status": "PASS",
+    "timing_rows": 600
+  },
+  "primary": {
+    "errors": [],
+    "event_rows": 1200,
+    "execution_failures": 0,
+    "expected_reference_queries": 100,
+    "factual_case_summary": [
+      {
+        "all_cases": 115,
+        "clarifications": 15,
+        "compiled_cases": 100,
+        "execution_failures": 0,
+        "factual_matches": 99,
+        "factual_matches_per_all_cases": 0.8608695652173913,
+        "factual_matches_per_compiled_cases": 0.99,
+        "factual_mismatches": 1,
+        "invalid_evidence": 0,
+        "missing_attempts": 0,
+        "pass": 1
+      },
+      {
+        "all_cases": 115,
+        "clarifications": 15,
+        "compiled_cases": 100,
+        "execution_failures": 0,
+        "factual_matches": 99,
+        "factual_matches_per_all_cases": 0.8608695652173913,
+        "factual_matches_per_compiled_cases": 0.99,
+        "factual_mismatches": 1,
+        "invalid_evidence": 0,
+        "missing_attempts": 0,
+        "pass": 2
+      },
+      {
+        "all_cases": 115,
+        "clarifications": 15,
+        "compiled_cases": 100,
+        "execution_failures": 0,
+        "factual_matches": 99,
+        "factual_matches_per_all_cases": 0.8608695652173913,
+        "factual_matches_per_compiled_cases": 0.99,
+        "factual_mismatches": 1,
+        "invalid_evidence": 0,
+        "missing_attempts": 0,
+        "pass": 3
+      },
+      {
+        "all_cases": 115,
+        "clarifications": 15,
+        "compiled_cases": 100,
+        "execution_failures": 0,
+        "factual_matches": 99,
+        "factual_matches_per_all_cases": 0.8608695652173913,
+        "factual_matches_per_compiled_cases": 0.99,
+        "factual_mismatches": 1,
+        "invalid_evidence": 0,
+        "missing_attempts": 0,
+        "pass": 4
+      },
+      {
+        "all_cases": 115,
+        "clarifications": 15,
+        "compiled_cases": 100,
+        "execution_failures": 0,
+        "factual_matches": 99,
+        "factual_matches_per_all_cases": 0.8608695652173913,
+        "factual_matches_per_compiled_cases": 0.99,
+        "factual_mismatches": 1,
+        "invalid_evidence": 0,
+        "missing_attempts": 0,
+        "pass": 5
+      }
+    ],
+    "factual_wrong_answer_unique_cases": [
+      "h051-two-edition-unchanged"
+    ],
+    "fetch_unverifiable_attempts": [],
+    "latency": {
+      "all_recorded_attempts_including_failures": {
+        "admission_ns": {
+          "maximum_ns": 17149,
+          "median_ns": 1300.0,
+          "minimum_ns": 650,
+          "n": 500,
+          "p95_ns": 3640,
+          "p99_ns": 3829
+        },
+        "fetch_ns": {
+          "maximum_ns": 230,
+          "median_ns": 60.0,
+          "minimum_ns": 30,
+          "n": 500,
+          "p95_ns": 169,
+          "p99_ns": 179
+        },
+        "rpr_completion_ns": {
+          "maximum_ns": 18320,
+          "median_ns": 1895.0,
+          "minimum_ns": 1010,
+          "n": 500,
+          "p95_ns": 4859,
+          "p99_ns": 5080
+        },
+        "search_ns": {
+          "maximum_ns": 2290,
+          "median_ns": 610.0,
+          "minimum_ns": 300,
+          "n": 500,
+          "p95_ns": 1219,
+          "p99_ns": 1400
+        }
+      },
+      "execution_failures": 0,
+      "expected_measured_attempts": 500,
+      "passes": [
+        {
+          "admission_ns": {
+            "maximum_ns": 4740,
+            "median_ns": 1340.0,
+            "minimum_ns": 680,
+            "n": 100,
+            "p95_ns": 3750,
+            "p99_ns": 3900
+          },
+          "fetch_ns": {
+            "maximum_ns": 230,
+            "median_ns": 60.0,
+            "minimum_ns": 40,
+            "n": 100,
+            "p95_ns": 170,
+            "p99_ns": 200
+          },
+          "pass": 1,
+          "rpr_completion_ns": {
+            "maximum_ns": 7030,
+            "median_ns": 2004.5,
+            "minimum_ns": 1080,
+            "n": 100,
+            "p95_ns": 5050,
+            "p99_ns": 5370
+          },
+          "search_ns": {
+            "maximum_ns": 2290,
+            "median_ns": 659.0,
+            "minimum_ns": 339,
+            "n": 100,
+            "p95_ns": 1391,
+            "p99_ns": 1470
+          }
+        },
+        {
+          "admission_ns": {
+            "maximum_ns": 3929,
+            "median_ns": 1309.5,
+            "minimum_ns": 680,
+            "n": 100,
+            "p95_ns": 3660,
+            "p99_ns": 3829
+          },
+          "fetch_ns": {
+            "maximum_ns": 170,
+            "median_ns": 60.0,
+            "minimum_ns": 30,
+            "n": 100,
+            "p95_ns": 160,
+            "p99_ns": 170
+          },
+          "pass": 2,
+          "rpr_completion_ns": {
+            "maximum_ns": 5200,
+            "median_ns": 1900.0,
+            "minimum_ns": 1049,
+            "n": 100,
+            "p95_ns": 4880,
+            "p99_ns": 5080
+          },
+          "search_ns": {
+            "maximum_ns": 1310,
+            "median_ns": 610.0,
+            "minimum_ns": 320,
+            "n": 100,
+            "p95_ns": 1250,
+            "p99_ns": 1291
+          }
+        },
+        {
+          "admission_ns": {
+            "maximum_ns": 17149,
+            "median_ns": 1305.0,
+            "minimum_ns": 660,
+            "n": 100,
+            "p95_ns": 3651,
+            "p99_ns": 14720
+          },
+          "fetch_ns": {
+            "maximum_ns": 179,
+            "median_ns": 60.0,
+            "minimum_ns": 30,
+            "n": 100,
+            "p95_ns": 160,
+            "p99_ns": 179
+          },
+          "pass": 3,
+          "rpr_completion_ns": {
+            "maximum_ns": 18320,
+            "median_ns": 1899.5,
+            "minimum_ns": 1010,
+            "n": 100,
+            "p95_ns": 4809,
+            "p99_ns": 15910
+          },
+          "search_ns": {
+            "maximum_ns": 1311,
+            "median_ns": 595.5,
+            "minimum_ns": 300,
+            "n": 100,
+            "p95_ns": 1200,
+            "p99_ns": 1260
+          }
+        },
+        {
+          "admission_ns": {
+            "maximum_ns": 3649,
+            "median_ns": 1290.0,
+            "minimum_ns": 660,
+            "n": 100,
+            "p95_ns": 3571,
+            "p99_ns": 3631
+          },
+          "fetch_ns": {
+            "maximum_ns": 180,
+            "median_ns": 60.0,
+            "minimum_ns": 30,
+            "n": 100,
+            "p95_ns": 160,
+            "p99_ns": 179
+          },
+          "pass": 4,
+          "rpr_completion_ns": {
+            "maximum_ns": 4851,
+            "median_ns": 1880.0,
+            "minimum_ns": 1019,
+            "n": 100,
+            "p95_ns": 4780,
+            "p99_ns": 4849
+          },
+          "search_ns": {
+            "maximum_ns": 1400,
+            "median_ns": 590.0,
+            "minimum_ns": 329,
+            "n": 100,
+            "p95_ns": 1210,
+            "p99_ns": 1251
+          }
+        },
+        {
+          "admission_ns": {
+            "maximum_ns": 3670,
+            "median_ns": 1290.5,
+            "minimum_ns": 650,
+            "n": 100,
+            "p95_ns": 3609,
+            "p99_ns": 3669
+          },
+          "fetch_ns": {
+            "maximum_ns": 179,
+            "median_ns": 60.0,
+            "minimum_ns": 40,
+            "n": 100,
+            "p95_ns": 169,
+            "p99_ns": 171
+          },
+          "pass": 5,
+          "rpr_completion_ns": {
+            "maximum_ns": 4900,
+            "median_ns": 1875.5,
+            "minimum_ns": 1011,
+            "n": 100,
+            "p95_ns": 4720,
+            "p99_ns": 4870
+          },
+          "search_ns": {
+            "maximum_ns": 1260,
+            "median_ns": 590.0,
+            "minimum_ns": 320,
+            "n": 100,
+            "p95_ns": 1171,
+            "p99_ns": 1250
+          }
+        }
+      ],
+      "pooled": {
+        "admission_ns": {
+          "maximum_ns": 17149,
+          "median_ns": 1300.0,
+          "minimum_ns": 650,
+          "n": 500,
+          "p95_ns": 3640,
+          "p99_ns": 3829
+        },
+        "fetch_ns": {
+          "maximum_ns": 230,
+          "median_ns": 60.0,
+          "minimum_ns": 30,
+          "n": 500,
+          "p95_ns": 169,
+          "p99_ns": 179
+        },
+        "rpr_completion_ns": {
+          "maximum_ns": 18320,
+          "median_ns": 1895.0,
+          "minimum_ns": 1010,
+          "n": 500,
+          "p95_ns": 4859,
+          "p99_ns": 5080
+        },
+        "search_ns": {
+          "maximum_ns": 2290,
+          "median_ns": 610.0,
+          "minimum_ns": 300,
+          "n": 500,
+          "p95_ns": 1219,
+          "p99_ns": 1400
+        }
+      },
+      "raw_attempts_discarded": 0,
+      "recorded_measured_attempts": 500,
+      "stability": {
+        "admission_ns": {
+          "max_min_ratio": 1.0501260151218146,
+          "pass_p95_ns": [
+            3750,
+            3660,
+            3651,
+            3571,
+            3609
+          ],
+          "spread_percent": 5.012601512181458,
+          "stable_within_ten_percent": true
+        },
+        "fetch_ns": {
+          "max_min_ratio": 1.0625,
+          "pass_p95_ns": [
+            170,
+            160,
+            160,
+            160,
+            169
+          ],
+          "spread_percent": 6.25,
+          "stable_within_ten_percent": true
+        },
+        "rpr_completion_ns": {
+          "max_min_ratio": 1.069915254237288,
+          "pass_p95_ns": [
+            5050,
+            4880,
+            4809,
+            4780,
+            4720
+          ],
+          "spread_percent": 6.991525423728806,
+          "stable_within_ten_percent": true
+        },
+        "search_ns": {
+          "max_min_ratio": 1.1878736122971818,
+          "pass_p95_ns": [
+            1391,
+            1250,
+            1200,
+            1210,
+            1171
+          ],
+          "spread_percent": 18.78736122971818,
+          "stable_within_ten_percent": false
+        }
+      }
+    },
+    "native_machine_identity_proven_here": false,
+    "raw_files_sha256": {
+      "attempt-events.jsonl": "05f4911ed8609fadbfb751117aa2a3bf2825c71028a5b58d8e73f198e288a87d",
+      "original-equivalence.jsonl": "85ddaf7e50861f6f957b9e49dd875050e1369fce875642b7d932b3804191933c",
+      "original-results.jsonl": "aabb7809260114cd31481c1c033bf41de949331611fcd314b6ce941b5af03b98",
+      "results.jsonl": "d06e1e6c6e0499ea74a0f7d9c068d9d27984fc082d7862408215cd53db75b517",
+      "run.json": "ae7423994f0bb64bf97e6b61de0d2285296196e96dac9a23491a0cc355612a41",
+      "runtime.json": "ed3b1eaecd45d4e4136917262564d3d155594d8c5d541f10cfdc4b5357e18e4d",
+      "timings.csv": "b5ecd222c49479732eb4785a2056165137462a2be1e15deddc15405d0d524ef4"
+    },
+    "reference_queries": 100,
+    "repeat_differences": 0,
+    "result_rows": 600,
+    "runtime_architecture_label": "x86_64",
+    "status": "PASS",
+    "timing_rows": 600
+  },
+  "scope": "Published factual constraints and saved measurements only; not a rerun of the engine, original natural-language compiler or complete private oracle"
+}

@@ -1,0 +1,65 @@
+{
+  "attempts_completed": 144,
+  "clock_boundary": "prepared query through ranked IDs and binary64 scores; sum of engine-active CLOCK_MONOTONIC_RAW spans",
+  "failures": 0,
+  "fetch_boundary": "sum of actual SQLite source-row reads, payload decode helper and JSON decode inside unchanged authoritative checks",
+  "first_evidence_boundary": "first verified payload arrival; does not imply full wave completion or complete ranked answer",
+  "frozen_index_unchanged": true,
+  "index_input_files": {
+    "config.json": {
+      "bytes": 691,
+      "sha256": "5124dcb8b76eebe52afa42fce4cebdbf04521dd4e583581d7cc13e591cecb51a"
+    },
+    "positions.json": {
+      "bytes": 34522,
+      "sha256": "e05efc0696c8b6c3136f5983b3405e32ab1a5076b882fd6772d79ba2e0aadaee"
+    },
+    "store/adaptive.sqlite": {
+      "bytes": 778240,
+      "sha256": "5fa99e81de873c697d6e11ebac701c0d5df1e22a31ff35daa5bc4f65957a7c93"
+    }
+  },
+  "index_manifest_sha256": "3572b4311128f53dfad8c40a05ea58eca7cd8867d3d0d73a305abc65f7bbd649",
+  "integrity_boundary": "remaining authoritative verification, payload/source hashing, canonical validation and current-evidence comparison; distinct from fetch_ns",
+  "measured_passes_completed": 5,
+  "measured_passes_requested": 5,
+  "order_files": [
+    {
+      "bytes": 1812,
+      "name": "warmup.tsv",
+      "sha256": "9124b58c2900867f94eb520b89715e399c072d61240f0e7eeb8d1c9e12f35699"
+    },
+    {
+      "bytes": 1812,
+      "name": "pass-1.tsv",
+      "sha256": "01f4ffe1cc9ece025edcceb1ce6f4c8e705e2ca529b72df57681ebcd342d4d14"
+    },
+    {
+      "bytes": 1812,
+      "name": "pass-2.tsv",
+      "sha256": "58a7a00325c657a1f6358af66fe86afa7173a77f7fd73feb90d50febc0b0af18"
+    },
+    {
+      "bytes": 1812,
+      "name": "pass-3.tsv",
+      "sha256": "d876750bed225a0db9ce67f6e32fd591179ca0d3237f8a3cad3226b1680e82f4"
+    },
+    {
+      "bytes": 1812,
+      "name": "pass-4.tsv",
+      "sha256": "935e878d470287affb02c91669a3d0cf3460b7adfee2c54a87b2796abd23fe97"
+    },
+    {
+      "bytes": 1812,
+      "name": "pass-5.tsv",
+      "sha256": "478af9fd29ac4058df7942eccf691286b7b55d5ffbd4922206508befb3eaa79f"
+    }
+  ],
+  "query_count": 24,
+  "ranked_output_boundary": "elapsed from prepared entry through final sort/limit/numeric ranked output; includes excluded work, excludes outer JSON/CSV/log I/O",
+  "schema": "andrew-radial-run-v1",
+  "score_rule": "unrounded binary64 ranking descending, exact ties ascending source ID; raw hex/full JSON scores retained, four-decimal display comparison separate",
+  "status": "complete",
+  "top_k": 10,
+  "wave_completion_boundary": "elapsed from prepared engine entry until every wave is finished and delivered evidence revalidated; includes fetch/integrity and instrumentation"
+}

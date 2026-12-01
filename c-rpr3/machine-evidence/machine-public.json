@@ -1,0 +1,127 @@
+{
+  "actual_engine_thread_count": 1,
+  "architecture": "x86_64",
+  "build_compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "build_flags": [
+    "-O2",
+    "-std=gnu11",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-Iport/compat",
+    "-static"
+  ],
+  "build_host": {
+    "machine": "x86_64",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "byte_order": "Little Endian",
+  "configuration_observations": {
+    "native": {
+      "disk_free_after_bytes": {
+        "bundle_filesystem": 5279256576,
+        "output_filesystem": 5279256576
+      },
+      "disk_free_before_bytes": {
+        "bundle_filesystem": 5282553856,
+        "output_filesystem": 5282553856
+      },
+      "protected_jobs_detected_after": 0,
+      "protected_jobs_detected_before": 0,
+      "quiet_preflight_busy_fraction_samples": [
+        0.0,
+        0.0
+      ],
+      "quiet_preflight_steal_tick_samples": [
+        0,
+        0
+      ],
+      "quiet_preflight_total_tick_samples": [
+        100,
+        100
+      ],
+      "ram_effective_available_after_bytes": 133523980288,
+      "ram_effective_available_before_bytes": 133553750016,
+      "ram_physical_available_after_bytes": 133523980288,
+      "ram_physical_available_before_bytes": 133553750016,
+      "selected_cpu": 2,
+      "selected_cpu_all_tick_deltas_during_configuration": {
+        "guest": 0,
+        "guest_nice": 0,
+        "idle": 23,
+        "iowait": 0,
+        "irq": 0,
+        "nice": 10,
+        "softirq": 0,
+        "steal": 0,
+        "system": 4,
+        "user": 0
+      },
+      "selected_cpu_steal_tick_delta_during_configuration": 0
+    },
+    "portablecrypto": {
+      "disk_free_after_bytes": {
+        "bundle_filesystem": 5275394048,
+        "output_filesystem": 5275394048
+      },
+      "disk_free_before_bytes": {
+        "bundle_filesystem": 5278691328,
+        "output_filesystem": 5278691328
+      },
+      "protected_jobs_detected_after": 0,
+      "protected_jobs_detected_before": 0,
+      "quiet_preflight_busy_fraction_samples": [
+        0.0,
+        0.0
+      ],
+      "quiet_preflight_steal_tick_samples": [
+        0,
+        0
+      ],
+      "quiet_preflight_total_tick_samples": [
+        101,
+        100
+      ],
+      "ram_effective_available_after_bytes": 133485748224,
+      "ram_effective_available_before_bytes": 133479804928,
+      "ram_physical_available_after_bytes": 133485748224,
+      "ram_physical_available_before_bytes": 133479804928,
+      "selected_cpu": 2,
+      "selected_cpu_all_tick_deltas_during_configuration": {
+        "guest": 0,
+        "guest_nice": 0,
+        "idle": 20,
+        "iowait": 0,
+        "irq": 0,
+        "nice": 14,
+        "softirq": 0,
+        "steal": 0,
+        "system": 4,
+        "user": 0
+      },
+      "selected_cpu_steal_tick_delta_during_configuration": 0
+    }
+  },
+  "cpu_frequency_and_governor": "not exposed in the recorded guest sysfs paths",
+  "cpu_model": "AMD EPYC 7763 64-Core Processor",
+  "disk_free_before_bytes": {
+    "bundle_filesystem": 5282598912,
+    "output_filesystem": 5282598912
+  },
+  "guest_is_native_x86_elf": true,
+  "guest_observation_scope": "Quiet checks and steal counters are guest-visible observations. They do not establish dedicated physical CPUs or eliminate unobserved host interference.",
+  "host_glibc": "2.39 (host tool record; C binaries are statically linked)",
+  "hypervisor": "KVM",
+  "input_machine_receipt_sha256": "254b5b84136a8ec4fa8d917e1ff4fe0f901e0e6bb4ac5368fca7d55abdfcfe30",
+  "kernel_release": "6.8.0-71-generic",
+  "logical_cpus_visible": 8,
+  "os": "Ubuntu 24.04.3 LTS",
+  "physical_exclusivity": "not established",
+  "ram_available_before_bytes": 133550895104,
+  "ram_effective_available_before_bytes": 133550895104,
+  "ram_total_bytes": 135073214464,
+  "runtime_libraries": "Statically linked libm, pthread and libc selected by the recorded GCC build. Individual static archive hashes and the resolved memcpy IFUNC were not recorded.",
+  "selected_cpu": 2,
+  "source_release": "Core remains in the private review artifact; this record contains no source code, hostnames, process IDs, absolute host paths or credentials.",
+  "timer_overhead": "No clock-overhead calibration or subtraction was performed. At these short intervals, the unquantified clock/dispatch contribution can matter substantially, especially for the fetch measurement.",
+  "virtualization_type": "full"
+}

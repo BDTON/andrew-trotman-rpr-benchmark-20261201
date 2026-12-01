@@ -1,0 +1,93 @@
+{
+  "all_latency_distributions_exactly_equal_to_private_original": true,
+  "all_numeric_timing_rows_preserved_byte_for_byte": true,
+  "all_quality_and_agreement_results_equal": true,
+  "every_warmup_and_measured_attempt_preserved": true,
+  "excluded": [
+    "original engine and derived integration",
+    "full smaps and live addresses",
+    "private host/process/access records",
+    "source passages and question text",
+    "private correspondence and source history"
+  ],
+  "files": [
+    {
+      "public_file": "results/x86-attempt-001/engine/timings.csv",
+      "public_sha256": "310eaa1233eacb3001c40f45e22709456eb874472d42d654524703e30a96114f",
+      "rule": "byte-identical numeric/ID evidence; no corpus text, paths or host identity",
+      "source_sha256": "310eaa1233eacb3001c40f45e22709456eb874472d42d654524703e30a96114f"
+    },
+    {
+      "public_file": "results/x86-attempt-001/engine/attempt-events.jsonl",
+      "public_sha256": "792a4b5acc4b8fe8c81901953c4a0db6223077b69bbc1340e4fdde0d9ba1b3b3",
+      "rule": "byte-identical numeric/ID evidence; no corpus text, paths or host identity",
+      "source_sha256": "792a4b5acc4b8fe8c81901953c4a0db6223077b69bbc1340e4fdde0d9ba1b3b3"
+    },
+    {
+      "public_file": "results/x86-attempt-001/engine/normal-api-events.jsonl",
+      "public_sha256": "1660bbbc2d559019c0991cccbd933380f8818c16258adf2898057c93d5ae8511",
+      "rule": "byte-identical numeric/ID evidence; no corpus text, paths or host identity",
+      "source_sha256": "1660bbbc2d559019c0991cccbd933380f8818c16258adf2898057c93d5ae8511"
+    },
+    {
+      "public_file": "results/x86-attempt-001/engine/results.jsonl",
+      "public_sha256": "fa08be7fbffcf33c4cb295b4e1c80d6fe9a3d805f2fc0362c386b901e058f179",
+      "rule": "Every attempt, hit ID, score, source reference/hash/version, numeric counter and measured clock retained. Query UUIDs and internal locators omitted; no passages or query text.",
+      "source_sha256": "4e0fc58518aa1b73447d793ca0a6506bfa7549d1445c5e3dc7a60084f7193457"
+    },
+    {
+      "public_file": "results/x86-attempt-001/engine/normal-api-results.jsonl",
+      "public_sha256": "8a54e9df38f5206a14a7f9e534d3b3f3bce1de03cf7d058326d22df2b7bf9b0b",
+      "rule": "Every attempt, hit ID, score, source reference/hash/version, numeric counter and measured clock retained. Query UUIDs and internal locators omitted; no passages or query text.",
+      "source_sha256": "023f9ccc9b6b08961a29bb8b2326f6ec595d81c701514f42b0b00b6edb3bd731"
+    },
+    {
+      "public_file": "results/x86-attempt-001/machine.json",
+      "public_sha256": "80e1ee0ba0ae248c06842c442826e3efa7db624aabcb0c1981974d2d14daf9a4",
+      "rule": "Explicit hardware/runtime allowlist; compiler metadata also drawn from post-run same-interpreter receipt",
+      "source_sha256": "9fde6faa2a2aa3a249f1875d0d21d9afb938d1f2eadc5229883ca8cb32b31229"
+    },
+    {
+      "public_file": "results/x86-attempt-001/engine/decoder-audit.json",
+      "public_sha256": "0ddf5441044b0c996d74e5f682c65532e22998b855d3949f1868831989fb8508",
+      "rule": "Actual payload/decoder inventory and canonical hashes; no host or passage fields",
+      "source_sha256": "0ddf5441044b0c996d74e5f682c65532e22998b855d3949f1868831989fb8508"
+    },
+    {
+      "public_file": "results/x86-attempt-001/engine/index-pages.json",
+      "public_sha256": "15d078964065b5c3572c8074567b8e85cb5484830528e47459f42e0ef8a102f1",
+      "rule": "Mapping counters preserved exactly; addresses, PID, mapping offsets and paths omitted",
+      "source_sha256": "8ae09e1f8f47842241307152c1f1d9a04c2f04627907d8ffd8f0582caf7404c1"
+    },
+    {
+      "public_file": "results/x86-attempt-001/engine/execution-proof.json",
+      "public_sha256": "b28560dc81aafc75732a5f013b2322b897b3dd596a328b8bd596d8010ff71f14",
+      "rule": "Public query text, internal geometry values, query UUIDs and sampled payload/locator details omitted. Event counts, source coverage and verified identity evidence retained.",
+      "source_sha256": "4cdf1e0da314704e1e6804472227e1c0511b0b6701cedfeb2c82eaff62881adc"
+    },
+    {
+      "public_file": "results/x86-attempt-001/attempt.json",
+      "public_sha256": "25f75de365526bf6a971579f3e3f50cccaab84b3e08f46bd6e60b38a5ef1cb54",
+      "rule": "Removed command lines and absolute host paths",
+      "source_sha256": "fa8870b366b421a65c04fabe0c9c2d1ccbe30edd3afa36716e9affa41a06a97a"
+    },
+    {
+      "public_file": "results/x86-attempt-001/engine/run.json",
+      "public_sha256": "0d30e760af1ffd56f8f56931a55de0debe3126ee503b41394d8bc01ab279ec8d",
+      "rule": "Run counts/boundaries and relative input hash manifest; no query text or host identity",
+      "source_sha256": "0d30e760af1ffd56f8f56931a55de0debe3126ee503b41394d8bc01ab279ec8d"
+    },
+    {
+      "public_file": "results/x86-attempt-001/index-identity.json",
+      "public_sha256": "4fa0c2783e81d4f74094b1ccfc6be6492a645826b0480b4001001cb360d34361",
+      "rule": "Portable file and canonical content hashes only; private build-machine record omitted",
+      "source_sha256": "94e7b95ef1f23cceb771509674c171aa0bc1930067beb4d1753f9617f5074744"
+    },
+    {
+      "public_file": "results/x86-attempt-001/cross-host-evidence.json",
+      "public_sha256": "de1a2aea9417dc41dd115c8319ce1e91ecef1ee19e1e950d0fffb6e6794a88e4",
+      "rule": "Explicit missing-second-host status",
+      "source_sha256": "de1a2aea9417dc41dd115c8319ce1e91ecef1ee19e1e950d0fffb6e6794a88e4"
+    }
+  ]
+}

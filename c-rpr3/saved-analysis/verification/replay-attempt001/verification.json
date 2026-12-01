@@ -1,0 +1,16 @@
+{
+  "clarification_cases": 15,
+  "comparison_status": "PASS",
+  "cross_architecture_complete": false,
+  "engine_or_original_compiler_executed": false,
+  "factual_wrong_answer_unique_case_count": 1,
+  "factual_wrong_answer_unique_cases": [
+    "h051-two-edition-unchanged"
+  ],
+  "input_manifest_sha256": "d9dd7363afc4a1aa4b63af1efe2a5b6e99576d10b81feb9ae1416fb8829cc4a3",
+  "meaning_of_pass": "Published evidence and factual-summary recomputation agree; not a claim that every answer is correct",
+  "original_full_oracle_replayed": false,
+  "packet_macs": "Retained synthetic benchmark fixture authentication; no service credential or signing key supplied; MAC cryptography not verified by this program",
+  "status": "PASS",
+  "verifier_sha256": "df733af50a74bbe29f86f36dd13117f51fdf7b9a1061178c86fd3875c3eeab4e"
+}

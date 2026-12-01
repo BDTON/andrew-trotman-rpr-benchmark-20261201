@@ -1,0 +1,14 @@
+{
+  "runtime": {
+    "implementation": "CPython",
+    "intended_major_minor": "3.12",
+    "third_party_runtime_packages": [],
+    "standard_library_components": ["sqlite3", "zlib", "hashlib", "math", "heapq"],
+    "pin_policy": "Exact interpreter, linked SQLite/zlib versions, executable SHA-256 and compiler string are recorded per native run; frozen Python engine and harness sources are pinned by SHA-256. No interpreter or system library is bundled."
+  },
+  "reference_test_only": {
+    "pytest": "8.3.5",
+    "included_in_runtime": false
+  },
+  "network_or_model_dependencies_during_search": []
+}

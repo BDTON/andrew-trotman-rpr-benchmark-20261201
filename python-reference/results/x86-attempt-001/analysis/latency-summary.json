@@ -1,0 +1,529 @@
+{
+  "failures": 0,
+  "measured_attempts": 120,
+  "measured_successes": 120,
+  "note": "All raw attempts retained. Nested decode/integrity subclocks are components of fetch verification, not additive independent intervals. Clock boundaries are specified by the frozen driver.",
+  "passes": [
+    {
+      "attempts": 24,
+      "failures": 0,
+      "fetch_ns": {
+        "max_ns": 55800273,
+        "median_ns": 49876976.5,
+        "min_ns": 39268376,
+        "n": 24,
+        "p95_ns": 50430244,
+        "p99_ns": 55800273
+      },
+      "fetch_verify_ns": {
+        "max_ns": 123000659,
+        "median_ns": 116682255.0,
+        "min_ns": 93830283,
+        "n": 24,
+        "p95_ns": 122155500,
+        "p99_ns": 123000659
+      },
+      "integrity_ns": {
+        "max_ns": 77331941,
+        "median_ns": 72011508.0,
+        "min_ns": 58088387,
+        "n": 24,
+        "p95_ns": 73219541,
+        "p99_ns": 77331941
+      },
+      "json_decode_ns": {
+        "max_ns": 16138455,
+        "median_ns": 15701678.0,
+        "min_ns": 12707077,
+        "n": 24,
+        "p95_ns": 16019632,
+        "p99_ns": 16138455
+      },
+      "pass": 1,
+      "payload_decode_ns": {
+        "max_ns": 1260893,
+        "median_ns": 1215141.0,
+        "min_ns": 989608,
+        "n": 24,
+        "p95_ns": 1249800,
+        "p99_ns": 1260893
+      },
+      "ranked_output_ns": {
+        "max_ns": 1073231970,
+        "median_ns": 1049567910.0,
+        "min_ns": 719436890,
+        "n": 24,
+        "p95_ns": 1061730040,
+        "p99_ns": 1073231970
+      },
+      "search_ns": {
+        "max_ns": 942870601,
+        "median_ns": 918998427.5,
+        "min_ns": 616628541,
+        "n": 24,
+        "p95_ns": 932469383,
+        "p99_ns": 942870601
+      },
+      "wave_completion_ns": {
+        "max_ns": 1070718779,
+        "median_ns": 1047078154.5,
+        "min_ns": 717601080,
+        "n": 24,
+        "p95_ns": 1059162880,
+        "p99_ns": 1070718779
+      }
+    },
+    {
+      "attempts": 24,
+      "failures": 0,
+      "fetch_ns": {
+        "max_ns": 50274980,
+        "median_ns": 49655992.0,
+        "min_ns": 39155860,
+        "n": 24,
+        "p95_ns": 50257650,
+        "p99_ns": 50274980
+      },
+      "fetch_verify_ns": {
+        "max_ns": 123008788,
+        "median_ns": 116302612.5,
+        "min_ns": 93066780,
+        "n": 24,
+        "p95_ns": 122866522,
+        "p99_ns": 123008788
+      },
+      "integrity_ns": {
+        "max_ns": 78419723,
+        "median_ns": 71929259.5,
+        "min_ns": 57476430,
+        "n": 24,
+        "p95_ns": 78295992,
+        "p99_ns": 78419723
+      },
+      "json_decode_ns": {
+        "max_ns": 15890193,
+        "median_ns": 15601028.5,
+        "min_ns": 12625060,
+        "n": 24,
+        "p95_ns": 15885227,
+        "p99_ns": 15890193
+      },
+      "pass": 2,
+      "payload_decode_ns": {
+        "max_ns": 1260376,
+        "median_ns": 1216836.5,
+        "min_ns": 951760,
+        "n": 24,
+        "p95_ns": 1246800,
+        "p99_ns": 1260376
+      },
+      "ranked_output_ns": {
+        "max_ns": 1071006180,
+        "median_ns": 1049238114.5,
+        "min_ns": 716749070,
+        "n": 24,
+        "p95_ns": 1069309890,
+        "p99_ns": 1071006180
+      },
+      "search_ns": {
+        "max_ns": 939258340,
+        "median_ns": 918871716.5,
+        "min_ns": 614691520,
+        "n": 24,
+        "p95_ns": 936898470,
+        "p99_ns": 939258340
+      },
+      "wave_completion_ns": {
+        "max_ns": 1068480990,
+        "median_ns": 1046757535.0,
+        "min_ns": 714962950,
+        "n": 24,
+        "p95_ns": 1066794560,
+        "p99_ns": 1068480990
+      }
+    },
+    {
+      "attempts": 24,
+      "failures": 0,
+      "fetch_ns": {
+        "max_ns": 55053615,
+        "median_ns": 49728752.5,
+        "min_ns": 39282382,
+        "n": 24,
+        "p95_ns": 50853118,
+        "p99_ns": 55053615
+      },
+      "fetch_verify_ns": {
+        "max_ns": 121341883,
+        "median_ns": 116463153.5,
+        "min_ns": 92748376,
+        "n": 24,
+        "p95_ns": 118274013,
+        "p99_ns": 121341883
+      },
+      "integrity_ns": {
+        "max_ns": 73040210,
+        "median_ns": 71828674.0,
+        "min_ns": 56979788,
+        "n": 24,
+        "p95_ns": 72793165,
+        "p99_ns": 73040210
+      },
+      "json_decode_ns": {
+        "max_ns": 16061439,
+        "median_ns": 15649428.5,
+        "min_ns": 12504280,
+        "n": 24,
+        "p95_ns": 15899464,
+        "p99_ns": 16061439
+      },
+      "pass": 3,
+      "payload_decode_ns": {
+        "max_ns": 1698053,
+        "median_ns": 1217176.0,
+        "min_ns": 988952,
+        "n": 24,
+        "p95_ns": 1263051,
+        "p99_ns": 1698053
+      },
+      "ranked_output_ns": {
+        "max_ns": 1071395949,
+        "median_ns": 1046857100.0,
+        "min_ns": 714117139,
+        "n": 24,
+        "p95_ns": 1067850920,
+        "p99_ns": 1071395949
+      },
+      "search_ns": {
+        "max_ns": 940964628,
+        "median_ns": 915875558.5,
+        "min_ns": 612404468,
+        "n": 24,
+        "p95_ns": 937165031,
+        "p99_ns": 940964628
+      },
+      "wave_completion_ns": {
+        "max_ns": 1068860490,
+        "median_ns": 1044335220.0,
+        "min_ns": 712300139,
+        "n": 24,
+        "p95_ns": 1065318830,
+        "p99_ns": 1068860490
+      }
+    },
+    {
+      "attempts": 24,
+      "failures": 0,
+      "fetch_ns": {
+        "max_ns": 50451050,
+        "median_ns": 49834556.5,
+        "min_ns": 39446814,
+        "n": 24,
+        "p95_ns": 50389054,
+        "p99_ns": 50451050
+      },
+      "fetch_verify_ns": {
+        "max_ns": 125093180,
+        "median_ns": 116618363.5,
+        "min_ns": 93184073,
+        "n": 24,
+        "p95_ns": 119156184,
+        "p99_ns": 125093180
+      },
+      "integrity_ns": {
+        "max_ns": 79961410,
+        "median_ns": 71886678.5,
+        "min_ns": 57237052,
+        "n": 24,
+        "p95_ns": 74985545,
+        "p99_ns": 79961410
+      },
+      "json_decode_ns": {
+        "max_ns": 16078900,
+        "median_ns": 15705260.5,
+        "min_ns": 12764944,
+        "n": 24,
+        "p95_ns": 15988042,
+        "p99_ns": 16078900
+      },
+      "pass": 4,
+      "payload_decode_ns": {
+        "max_ns": 1246703,
+        "median_ns": 1223184.0,
+        "min_ns": 983881,
+        "n": 24,
+        "p95_ns": 1243491,
+        "p99_ns": 1246703
+      },
+      "ranked_output_ns": {
+        "max_ns": 1070681719,
+        "median_ns": 1049460980.0,
+        "min_ns": 712526920,
+        "n": 24,
+        "p95_ns": 1064546790,
+        "p99_ns": 1070681719
+      },
+      "search_ns": {
+        "max_ns": 938788863,
+        "median_ns": 920383906.0,
+        "min_ns": 610353974,
+        "n": 24,
+        "p95_ns": 930939354,
+        "p99_ns": 938788863
+      },
+      "wave_completion_ns": {
+        "max_ns": 1068173810,
+        "median_ns": 1046981095.0,
+        "min_ns": 710742800,
+        "n": 24,
+        "p95_ns": 1062059090,
+        "p99_ns": 1068173810
+      }
+    },
+    {
+      "attempts": 24,
+      "failures": 0,
+      "fetch_ns": {
+        "max_ns": 54645214,
+        "median_ns": 49657755.0,
+        "min_ns": 39244643,
+        "n": 24,
+        "p95_ns": 50780950,
+        "p99_ns": 54645214
+      },
+      "fetch_verify_ns": {
+        "max_ns": 122803277,
+        "median_ns": 117191837.0,
+        "min_ns": 93162390,
+        "n": 24,
+        "p95_ns": 119283920,
+        "p99_ns": 122803277
+      },
+      "integrity_ns": {
+        "max_ns": 78039798,
+        "median_ns": 72389814.5,
+        "min_ns": 57519177,
+        "n": 24,
+        "p95_ns": 75648760,
+        "p99_ns": 78039798
+      },
+      "json_decode_ns": {
+        "max_ns": 16137870,
+        "median_ns": 15653119.0,
+        "min_ns": 12571482,
+        "n": 24,
+        "p95_ns": 15969314,
+        "p99_ns": 16137870
+      },
+      "pass": 5,
+      "payload_decode_ns": {
+        "max_ns": 1293090,
+        "median_ns": 1210013.0,
+        "min_ns": 964041,
+        "n": 24,
+        "p95_ns": 1257942,
+        "p99_ns": 1293090
+      },
+      "ranked_output_ns": {
+        "max_ns": 1066062689,
+        "median_ns": 1044904210.0,
+        "min_ns": 713462010,
+        "n": 24,
+        "p95_ns": 1064821190,
+        "p99_ns": 1066062689
+      },
+      "search_ns": {
+        "max_ns": 935777997,
+        "median_ns": 915852520.5,
+        "min_ns": 611248408,
+        "n": 24,
+        "p95_ns": 933643082,
+        "p99_ns": 935777997
+      },
+      "wave_completion_ns": {
+        "max_ns": 1063529809,
+        "median_ns": 1042440189.5,
+        "min_ns": 711679850,
+        "n": 24,
+        "p95_ns": 1062319350,
+        "p99_ns": 1063529809
+      }
+    }
+  ],
+  "pooled": {
+    "fetch_ns": {
+      "max_ns": 55800273,
+      "median_ns": 49739372.5,
+      "min_ns": 39155860,
+      "n": 120,
+      "p95_ns": 50654291,
+      "p99_ns": 55053615
+    },
+    "fetch_verify_ns": {
+      "max_ns": 125093180,
+      "median_ns": 116665780.5,
+      "min_ns": 92748376,
+      "n": 120,
+      "p95_ns": 121341883,
+      "p99_ns": 123008788
+    },
+    "integrity_ns": {
+      "max_ns": 79961410,
+      "median_ns": 71973835.5,
+      "min_ns": 56979788,
+      "n": 120,
+      "p95_ns": 75648760,
+      "p99_ns": 78419723
+    },
+    "json_decode_ns": {
+      "max_ns": 16138455,
+      "median_ns": 15657481.0,
+      "min_ns": 12504280,
+      "n": 120,
+      "p95_ns": 15969314,
+      "p99_ns": 16137870
+    },
+    "payload_decode_ns": {
+      "max_ns": 1698053,
+      "median_ns": 1215563.0,
+      "min_ns": 951760,
+      "n": 120,
+      "p95_ns": 1250712,
+      "p99_ns": 1293090
+    },
+    "ranked_output_ns": {
+      "max_ns": 1073231970,
+      "median_ns": 1049217915.0,
+      "min_ns": 712526920,
+      "n": 120,
+      "p95_ns": 1067543240,
+      "p99_ns": 1071395949
+    },
+    "search_ns": {
+      "max_ns": 942870601,
+      "median_ns": 917766675.5,
+      "min_ns": 610353974,
+      "n": 120,
+      "p95_ns": 936898470,
+      "p99_ns": 940964628
+    },
+    "wave_completion_ns": {
+      "max_ns": 1070718779,
+      "median_ns": 1046683920.0,
+      "min_ns": 710742800,
+      "n": 120,
+      "p95_ns": 1064916251,
+      "p99_ns": 1068860490
+    }
+  },
+  "quantiles": "Median averages two middle values for even n; p95/p99 nearest rank ceil(p*n)",
+  "raw_attempts_removed": 0,
+  "stability": {
+    "fetch_ns": {
+      "max_min_ratio": 1.0118483056808267,
+      "per_pass_p95_ns": [
+        50430244,
+        50257650,
+        50853118,
+        50389054,
+        50780950
+      ],
+      "prespecified_descriptive_rule": "max(pass p95)/min(pass p95) <= 1.10; instability is reported, never trimmed",
+      "spread_percent": 1.1848305680826732,
+      "within_ten_percent": true
+    },
+    "fetch_verify_ns": {
+      "max_min_ratio": 1.0388294003349663,
+      "per_pass_p95_ns": [
+        122155500,
+        122866522,
+        118274013,
+        119156184,
+        119283920
+      ],
+      "prespecified_descriptive_rule": "max(pass p95)/min(pass p95) <= 1.10; instability is reported, never trimmed",
+      "spread_percent": 3.882940033496629,
+      "within_ten_percent": true
+    },
+    "integrity_ns": {
+      "max_min_ratio": 1.075595380417928,
+      "per_pass_p95_ns": [
+        73219541,
+        78295992,
+        72793165,
+        74985545,
+        75648760
+      ],
+      "prespecified_descriptive_rule": "max(pass p95)/min(pass p95) <= 1.10; instability is reported, never trimmed",
+      "spread_percent": 7.55953804179279,
+      "within_ten_percent": true
+    },
+    "json_decode_ns": {
+      "max_min_ratio": 1.0084610059396697,
+      "per_pass_p95_ns": [
+        16019632,
+        15885227,
+        15899464,
+        15988042,
+        15969314
+      ],
+      "prespecified_descriptive_rule": "max(pass p95)/min(pass p95) <= 1.10; instability is reported, never trimmed",
+      "spread_percent": 0.8461005939669697,
+      "within_ten_percent": true
+    },
+    "payload_decode_ns": {
+      "max_min_ratio": 1.0157299087810046,
+      "per_pass_p95_ns": [
+        1249800,
+        1246800,
+        1263051,
+        1243491,
+        1257942
+      ],
+      "prespecified_descriptive_rule": "max(pass p95)/min(pass p95) <= 1.10; instability is reported, never trimmed",
+      "spread_percent": 1.5729908781004553,
+      "within_ten_percent": true
+    },
+    "ranked_output_ns": {
+      "max_min_ratio": 1.00713914998581,
+      "per_pass_p95_ns": [
+        1061730040,
+        1069309890,
+        1067850920,
+        1064546790,
+        1064821190
+      ],
+      "prespecified_descriptive_rule": "max(pass p95)/min(pass p95) <= 1.10; instability is reported, never trimmed",
+      "spread_percent": 0.713914998581,
+      "within_ten_percent": true
+    },
+    "search_ns": {
+      "max_min_ratio": 1.0066875215590037,
+      "per_pass_p95_ns": [
+        932469383,
+        936898470,
+        937165031,
+        930939354,
+        933643082
+      ],
+      "prespecified_descriptive_rule": "max(pass p95)/min(pass p95) <= 1.10; instability is reported, never trimmed",
+      "spread_percent": 0.6687521559003651,
+      "within_ten_percent": true
+    },
+    "wave_completion_ns": {
+      "max_min_ratio": 1.0072053884667862,
+      "per_pass_p95_ns": [
+        1059162880,
+        1066794560,
+        1065318830,
+        1062059090,
+        1062319350
+      ],
+      "prespecified_descriptive_rule": "max(pass p95)/min(pass p95) <= 1.10; instability is reported, never trimmed",
+      "spread_percent": 0.72053884667862,
+      "within_ten_percent": true
+    }
+  },
+  "unique_measured_queries": 24,
+  "warmup_attempts": 24
+}

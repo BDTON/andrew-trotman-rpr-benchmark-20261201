@@ -1,0 +1,137 @@
+{
+  "affinity_after_warmup": [
+    2
+  ],
+  "architecture": "x86_64",
+  "compiler": "GCC 13.3.0",
+  "cpu_model": "AMD EPYC 7763 64-Core Processor",
+  "disk_free_before_bytes": 5324263424,
+  "kernel_and_libc": "Linux-6.8.0-71-generic-x86_64-with-glibc2.39",
+  "os": "Ubuntu 24.04.3 LTS",
+  "python_build_flags": {
+    "CC": "x86_64-linux-gnu-gcc",
+    "CFLAGS": "-fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall",
+    "LDFLAGS": "-Wl,-Bsymbolic-functions  -Wl,-z,relro -g -fwrapv -O2   ",
+    "MULTIARCH": "x86_64-linux-gnu",
+    "PY_CFLAGS": "-fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall",
+    "SOABI": "cpython-312-x86_64-linux-gnu"
+  },
+  "python_elf_little_endian": true,
+  "python_elf_machine": 62,
+  "python_executable_sha256": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f",
+  "ram_available_before_bytes": 133561192448,
+  "ram_total_kib": 131907436,
+  "redaction": "Hostname, addresses, accounts, process IDs, boot ID, SSH route, cgroup paths, process listings and absolute workspace paths omitted.",
+  "runtime": {
+    "affinity": [
+      2
+    ],
+    "background_enabled": false,
+    "clock": "CLOCK_MONOTONIC_RAW",
+    "default_search_route": "geometric_wavefront",
+    "implementation": "cpython",
+    "loaded_private_modules": [
+      {
+        "module": "__main__",
+        "path": "engine_driver.py",
+        "sha256": "0cafa78cbff962ba2ec5240f592c68416970d480aedc40f139a0940359c6b60b"
+      },
+      {
+        "module": "clock_support",
+        "path": "clock_support.py",
+        "sha256": "7852bacfadcbc932c1f15014638d695383689f46aeb56e0729eb1bdcdf3fe53b"
+      },
+      {
+        "module": "instrumented_wavefront",
+        "path": "instrumented_wavefront.py",
+        "sha256": "9c83c0ab36f88db9ca2cd2332bf339769d0b3517dff36bfe1e22b11c70e676ab"
+      },
+      {
+        "module": "mitre_document_search",
+        "path": "mitre_document_search.py",
+        "sha256": "c638f9892940cdc169cc2bace96504823153de324796a07137e8a9cc2ba68d1e"
+      },
+      {
+        "module": "runtime_records",
+        "path": "runtime_records.py",
+        "sha256": "aa7d92a31ddf676ec1a2374ff57ffebfecee91ed163ea6633a115948bb35ce8d"
+      },
+      {
+        "module": "vendor",
+        "path": "vendor/__init__.py",
+        "sha256": "54f63307085effceea87a504dc731da1f13683e848a6f8e672e6be1a36211b76"
+      },
+      {
+        "module": "vendor.reference",
+        "path": "vendor/reference/__init__.py",
+        "sha256": "7cf424b2ac08248d7c781c8c9c6baddf54b28a8077014bc4f17570f87978ffa4"
+      },
+      {
+        "module": "vendor.reference.adaptive_mitre",
+        "path": "vendor/reference/adaptive_mitre.py",
+        "sha256": "78d7f95efbf65c38d84dcee7b12ed78b3821f6add81145ce4a5f722df1413361"
+      },
+      {
+        "module": "vendor.reference.candidate_session",
+        "path": "vendor/reference/candidate_session.py",
+        "sha256": "c51f9fe0c8c166eb73e9f433fc8f4f4307d605713bf366f51c19d944f0d3359d"
+      },
+      {
+        "module": "vendor.reference.compact_scout",
+        "path": "vendor/reference/compact_scout.py",
+        "sha256": "c9fb22082f8765458c4db3ac99175dfbf1fb6c7de38b8412a6252be3839a94ad"
+      },
+      {
+        "module": "vendor.reference.global_scout",
+        "path": "vendor/reference/global_scout.py",
+        "sha256": "fbf20be94dca2b3a86e69fcb0a2cab49d357a9d25039c03dfc0e943ca9e4a7b5"
+      },
+      {
+        "module": "vendor.reference.wavefront_rpr",
+        "path": "vendor/reference/wavefront_rpr.py",
+        "sha256": "3f3e4654c694579d4348cec68508f44f0d9f92c2a845c3f0460f9ad7c655f01d"
+      }
+    ],
+    "machine": "x86_64",
+    "platform": "Linux-6.8.0-71-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "python_flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=0, verbose=0, bytes_warning=0, quiet=0, hash_randomization=0, isolated=0, dev_mode=False, utf8_mode=1, warn_default_encoding=0, safe_path=False, int_max_str_digits=4300)",
+    "python_hash_seed": "0",
+    "sqlite_version": "3.45.1",
+    "stdlib_only": true,
+    "zlib_runtime_version": "1.3",
+    "zlib_version": "1.3"
+  },
+  "selected_cpu": 2,
+  "selected_cpu_steal_tick_delta": 5,
+  "selected_cpu_tick_delta_during_run": [
+    3,
+    17298,
+    114,
+    246,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0
+  ],
+  "short_quiet_samples_before": {
+    "2": [
+      {
+        "busy_fraction": 0.0,
+        "steal_ticks": 0,
+        "total_ticks": 100
+      },
+      {
+        "busy_fraction": 0.0,
+        "steal_ticks": 0,
+        "total_ticks": 100
+      }
+    ]
+  },
+  "speed_qualification": "Exploratory KVM guest timings. Physical host exclusivity, other-tenant work and fixed CPU frequency were not established. No architecture-only speed claim.",
+  "threads_after_warmup": 1,
+  "vcpu_count": 8,
+  "virtualization": "kvm"
+}

@@ -1,0 +1,8 @@
+{
+  "benchmark_executed": true,
+  "completed_utc": "2026-12-01T15:59:42.333450+00:00",
+  "cross_architecture_complete": false,
+  "qualification": "Capacity-bounded relevance-preserving validation cohort; physical exclusivity and complete allocator-page attribution remain separately reported limits",
+  "started_utc": "2026-12-01T15:56:42.995405+00:00",
+  "status": "VERIFIED_ONE_HOST"
+}

@@ -1,0 +1,11 @@
+{
+  "canonical_field_sha256": "cd249677c6b5f6c3880211c493b9b772413d5131f9d15f368a33dfb5b4d99510",
+  "canonical_sources_sha256": "0c1087391b485d18ae4259b1186628dbd2be72d8a17a44375179cecf19ecfe14",
+  "input_files": {
+    "config.json": "5124dcb8b76eebe52afa42fce4cebdbf04521dd4e583581d7cc13e591cecb51a",
+    "index-build.json": "3572b4311128f53dfad8c40a05ea58eca7cd8867d3d0d73a305abc65f7bbd649",
+    "positions.json": "e05efc0696c8b6c3136f5983b3405e32ab1a5076b882fd6772d79ba2e0aadaee",
+    "store/adaptive.sqlite": "5fa99e81de873c697d6e11ebac701c0d5df1e22a31ff35daa5bc4f65957a7c93"
+  },
+  "input_index_unchanged": true
+}

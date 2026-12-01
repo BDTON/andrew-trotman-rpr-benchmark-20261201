@@ -1,0 +1,6 @@
+/source-pdfs/
+/source-receipt.json
+/verification/
+**/__pycache__/
+/python-reference/data/
+*.pyc
